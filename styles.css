@@ -543,3 +543,27 @@ body.has-pointer .cursor-glow { opacity: 1; }
   .hero__h1 .line__in { transform: none; }
   .ba__col--after li { opacity: 1; }
 }
+
+/* past clients */
+.clients { padding-top: 0; }
+.clients .exp__side { position: static; }
+.clients .timeline { padding-left: 0; }
+.clients .timeline::before, .clients .job::before { display: none; }
+
+/* experience: wide header, two-column cards */
+.experience--wide .exp__grid { grid-template-columns: 1fr; gap: clamp(36px, 5vw, 60px); }
+.experience--wide .exp__side { position: static; display: grid; grid-template-columns: 1.15fr .85fr; gap: 24px clamp(30px, 6vw, 90px); align-items: end; }
+.experience--wide .exp__side .btn { margin-top: 24px; }
+.experience--wide .timeline { padding-left: 0; grid-template-columns: 1fr 1fr; gap: 20px; }
+.experience--wide .timeline::before, .experience--wide .job::before { display: none; }
+.experience--wide .job { display: flex; flex-direction: column; }
+.experience--wide .job .chips { margin-top: auto; padding-top: 22px; }
+.experience--wide .job:first-child { grid-column: 1 / -1; border-color: color-mix(in oklab, var(--accent) 35%, var(--line)); }
+.experience--wide .job:first-child { display: grid; grid-template-columns: 1.4fr .6fr; column-gap: clamp(30px, 5vw, 70px); align-items: start; }
+.experience--wide .job:first-child .job__head, .experience--wide .job:first-child > p { grid-column: 1; }
+.experience--wide .job:first-child .chips { grid-column: 2; grid-row: 1 / span 2; align-self: center; align-content: flex-start; margin-top: 0; padding: 4px 0 4px clamp(24px, 4vw, 50px); border-left: 1px solid var(--line-2); }
+@media (max-width: 860px) {
+  .experience--wide .exp__side, .experience--wide .timeline { grid-template-columns: 1fr; }
+  .experience--wide .job:first-child { display: flex; }
+  .experience--wide .job:first-child .chips { border-left: 0; padding: 22px 0 0; margin-top: auto; }
+}
