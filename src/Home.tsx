@@ -132,7 +132,7 @@ export default function Home() {
               <a className="btn btn--primary" href="#book">Find what I can automate for you</a>
               <a className="btn btn--outline" href="#services">See what I fix</a>
             </div>
-            <p className="note">Free 30 minute call · No pitch · No pressure</p>
+            <p className="note">Free 15 minute call · No pitch · No pressure</p>
           </div>
           <Workflow />
         </div>
@@ -288,7 +288,7 @@ export default function Home() {
       </Section>
 
       <Section id="book" label="Let’s talk" title="Not sure what to automate? Let’s find out." tone="brand" center
-        intro="Book a free 30 minute call. Tell me how your week looks today and I’ll tell you honestly where a system could give you time back.">
+        intro="Book a free 15 minute call. Tell me how your week looks today and I’ll tell you honestly where a system could give you time back.">
         <div className="calendar" data-reveal>
           <div ref={calendar} className="calendar__widget" />
         </div>
