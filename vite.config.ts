@@ -1,0 +1,11 @@
+import { defineConfig } from 'vite';
+import react from '@vitejs/plugin-react';
+
+export default defineConfig({
+  plugins: [react()],
+  build: {
+    rollupOptions: process.argv.includes('--ssr') ? {} : {
+      input: { home: 'index.html', privacy: 'privacy-policy.html' },
+    },
+  },
+});
