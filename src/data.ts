@@ -1,4 +1,6 @@
 export const LINKEDIN = 'https://www.linkedin.com/in/pritamlaskar/';
+export const BEHANCE = 'https://www.behance.net/pritamlaskar2';
+export const BEHANCE_APP = 'https://www.behance.net/gallery/257583617/Vegan-Meal-Planner-App-UIUX-Design';
 export const RSG_LINKEDIN = 'https://www.linkedin.com/company/refsg/home/';
 
 export const facts = [
@@ -60,7 +62,7 @@ export const rsg = {
   name: 'Refrigerated Solutions Group (RSG)',
   url: 'https://refsg.com/',
   role: 'Digital Content & Strategy',
-  where: 'Remote · Freelance',
+  where: 'Remote · Hudson, United States',
   when: 'Aug 2026 to Present',
   intro: 'RSG is a commercial refrigeration manufacturer with several walk-in and refrigeration product lines. I run a repeatable monthly content process for them: every topic researched, every graphic designed on brand and checked with their team before it goes out.',
   steps: [
@@ -96,6 +98,14 @@ export const shots = [
     alt: 'Product graphic “Keep the box and swap the system” showing the Capsule Pak ECO Retrofit Kit above a walk-in ceiling.' },
 ];
 
+export const sites = [
+  { file: 'aeris', tag: 'Website design · HVAC', title: 'Aeris Climate Systems', text: 'A technical B2B site for a climate and HVAC systems firm: clear system categories, performance figures and a calm, engineered look.' },
+  { file: 'dolphin', tag: 'Website design · Property services', title: 'Dolphin Property Services', text: 'A trust led corporate site for a property management company, with simple paths for residents, tenants and commercial clients.' },
+  { file: 'reliance', tag: 'Website design · B2B services', title: 'Reliance Property Services', text: 'A national B2B services site that explains each service line and who it is for, in plain language, at a glance.' },
+];
+
+export const appScreens = [['home', 'Home'], ['weekly-plan', 'Weekly plan'], ['onboarding', 'Onboarding'], ['shopping-list', 'Shopping list']];
+
 export const approach = [
   ['Content', 'What you publish is clear, consistent and on brand, every time.'],
   ['Accuracy', 'Numbers, units and claims are checked against your sources before anything ships.'],
@@ -111,7 +121,7 @@ export const steps = [
 ];
 
 export const jobs = [
-  { role: 'Digital Content & Strategy', org: 0, when: 'Aug 2026 to Present', where: 'Remote · Freelance',
+  { role: 'Digital Content & Strategy', org: 0, when: 'Aug 2026 to Present', where: 'Remote · Hudson, United States',
     text: 'Run a repeatable monthly content process for a commercial refrigeration manufacturer: sourced research for each topic, a brand system that keeps every graphic consistent, and a monthly set of carousels, before and after images, spec cards and diagrams, designed and checked with their team.',
     tools: ['Prompt Engineering', 'Canva', 'Google Nano Banana', 'OpenAI Image 2.0', 'Adobe', 'Claude Code'] },
   { role: 'Data & Automation Engineer', org: 1, when: 'Jul 2026 to Present', where: 'Remote · Shanghai, China',

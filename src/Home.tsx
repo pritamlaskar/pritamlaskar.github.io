@@ -251,6 +251,34 @@ export default function Home() {
         <Gallery />
       </Section>
 
+      <Section id="more" label="Web design and product work" title="Beyond social graphics: websites and apps"
+        intro="The same habit of clear structure and careful detail, applied to websites and a mobile app. More projects are on my Behance profile.">
+        <ul className="grid grid--3 sites" data-reveal>
+          {d.sites.map((s) => (
+            <li className="card site" key={s.file}>
+              <img src={`/assets/more/${s.file}.webp`} alt={`${s.title} website design`} width="1280" loading="lazy" />
+              <div><p className="site__tag">{s.tag}</p><h3>{s.title}</h3><p>{s.text}</p></div>
+            </li>
+          ))}
+        </ul>
+        <div className="app card" data-reveal>
+          <div className="app__copy">
+            <p className="site__tag">Product design · Mobile app</p>
+            <h3>Vegan Meal Planner app</h3>
+            <p>A mobile app that helps people plan a week of meals and build the shopping list, designed from first launch through to subscription. I mapped the user flow, then designed each screen.</p>
+            <div className="actions">
+              <a className="btn btn--outline btn--sm" href={d.BEHANCE_APP} target="_blank" rel="noopener">View the full case ↗</a>
+              <a className="btn btn--outline btn--sm" href={d.BEHANCE} target="_blank" rel="noopener">All work on Behance ↗</a>
+            </div>
+          </div>
+          <ul className="app__screens">
+            {d.appScreens.map(([f, n]) => (
+              <li key={f}><img src={`/assets/more/app-${f}.webp`} alt={`Vegan Meal Planner app screen: ${n}`} width="540" loading="lazy" /></li>
+            ))}
+          </ul>
+        </div>
+      </Section>
+
       <Section id="approach" label="How I work" title="A partner for content, accuracy, digital strategy and AI" tone="dark"
         intro="I do not sell follower counts or promise leads. I take care of what I can control: content that is accurate, consistent and on brand, published on time, with a plan behind it. I work like a member of your team, not a black box.">
         <ul className="grid grid--4 pillars" data-reveal>
