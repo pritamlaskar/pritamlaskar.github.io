@@ -3,6 +3,7 @@ import { LINKEDIN } from './data';
 
 const links = [
   ['#services', 'Services'],
+  ['#rsg', 'RSG work'],
   ['#process', 'Process'],
   ['#experience', 'Experience'],
   ['#about', 'About'],
@@ -40,11 +41,11 @@ export default function Layout({ base = '', children }: { base?: string; childre
 
       <footer className="footer">
         <div className="wrap footer__top">
-          <p>Get hours back every week.</p>
+          <p>Accurate technical content for industrial brands.</p>
           <a className="btn btn--light" href={base + '#book'}>Book a free call</a>
         </div>
         <div className="wrap footer__in">
-          <span>© {new Date().getFullYear()} Pritam Laskar · Automation &amp; AI for growing businesses</span>
+          <span>© {new Date().getFullYear()} Pritam Laskar · Industrial graphic design, prompt engineering, automation and AI strategy</span>
           <span className="footer__links">
             <a href={LINKEDIN} target="_blank" rel="noopener">LinkedIn</a>
             <a href="/privacy-policy.html">Privacy Policy</a>
