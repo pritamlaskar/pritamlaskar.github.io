@@ -9,6 +9,7 @@ const links = [
   ['#faq', 'FAQ'],
 ];
 
+
 /** `base` is '' on the home page and '/' elsewhere, so section links still work. */
 export default function Layout({ base = '', children }: { base?: string; children: ReactNode }) {
   const [open, setOpen] = useState(false);
@@ -29,6 +30,7 @@ export default function Layout({ base = '', children }: { base?: string; childre
             {links.map(([href, label]) => (
               <a key={href} href={base + href} onClick={close}>{label}</a>
             ))}
+            <a href="/privacy-policy.html" onClick={close}>Privacy</a>
             <a className="btn btn--primary btn--sm" href={base + '#book'} onClick={close}>Book a free call</a>
           </nav>
         </div>
