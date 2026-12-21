@@ -50,39 +50,6 @@ function PrePublishCheck() {
 }
 
 /** Shows what an accuracy check catches, on a made up spec card. */
-function AccuracyDemo() {
-  const [checked, setChecked] = useState(false);
-  return (
-    <div className="demo" data-reveal>
-      <div className="demo__head">
-        <div>
-          <p className="demo__tag">Illustrative example · not a real product</p>
-          <h3>Condensing unit spec card</h3>
-        </div>
-        <div className="demo__toggle" role="group" aria-label="Choose a version of the card">
-          <button aria-pressed={!checked} onClick={() => setChecked(false)}>AI first draft</button>
-          <button aria-pressed={checked} onClick={() => setChecked(true)}>After accuracy check</button>
-        </div>
-      </div>
-      <dl className="demo__rows">
-        {d.demoRows.map((r) => (
-          <div key={r.label} className={checked ? 'is-ok' : 'is-bad'}>
-            <dt>{r.label}</dt>
-            <dd>
-              <strong>{checked ? r.fixed : r.draft}</strong>
-              <small>{checked ? 'Matches the spec sheet' : r.note}</small>
-            </dd>
-            <span className="demo__mark" aria-hidden="true">{checked ? '✓' : '!'}</span>
-          </div>
-        ))}
-      </dl>
-      <p className="demo__foot" aria-live="polite">
-        {checked ? 'All four lines now match the source documents.' : 'Four errors a reader could spot, all plausible at a glance.'}
-      </p>
-    </div>
-  );
-}
-
 function Solutions() {
   const [active, setActive] = useState(0);
   const s = d.services[active];
@@ -271,7 +238,6 @@ export default function Home() {
             <li className="card" key={title}><h3>{title}</h3><p>{text}</p></li>
           ))}
         </ul>
-        <AccuracyDemo />
       </Section>
 
       <Section id="services" label="Services" title="What I can take on for your team"

@@ -28,12 +28,6 @@ export const risks = [
 ];
 
 /** Illustrative spec card for the accuracy demo. Not a real product. */
-export const demoRows = [
-  { label: 'Model', draft: 'XR-42A', fixed: 'XR-24A', note: 'Digits transposed against the spec sheet' },
-  { label: 'Temperature range', draft: '−10 °C to 35 °F', fixed: '−10 °F to 35 °F', note: 'Mixed units in one range' },
-  { label: 'Refrigerant', draft: 'Cooling gas', fixed: 'R-290', note: 'Engineering name, not a generic term' },
-  { label: 'Electrical', draft: '155 V / 60 Hz', fixed: '115 V / 60 Hz', note: 'Typo against the nameplate' },
-];
 
 export const companies = [
   { name: 'RSG', url: 'https://refsg.com/', logo: '/assets/logos/rsg.jpg', tag: 'Refrigeration manufacturer' },
