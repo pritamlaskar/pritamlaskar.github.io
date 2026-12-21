@@ -165,7 +165,7 @@ export default function Home() {
           <div className="hero__copy">
             <p className="pill">HVAC · Refrigeration · Industrial</p>
             <h1>Technical social content for industrial brands, <em>designed to be accurate.</em></h1>
-            <p className="intro">I’m an industrial graphic designer, prompt engineer and automation specialist. I design accurate social media graphics for HVAC, refrigeration and industrial manufacturers. Every graphic is designed, read and checked by a person against your specs. Tools and AI only speed up the routine parts.</p>
+            <p className="intro">I’m an industrial graphic designer, prompt engineer and automation specialist. I design accurate social media graphics for HVAC, refrigeration and industrial manufacturers. Every graphic is designed, read and checked by me against your specs. Tools and AI only speed up the routine parts.</p>
             <p className="partner">Your partner for <b>content</b>, <b>accuracy</b>, <b>digital strategy</b> and <b>AI</b>.</p>
             <div className="actions">
               <a className="btn btn--primary" href="#book">Book a 15 minute call</a>
@@ -215,7 +215,7 @@ export default function Home() {
       </Section>
 
       <Section id="accuracy" label="Why accuracy" title="One wrong number costs more than a missed post" tone="tint"
-        intro="Your readers are engineers, contractors and distributors. They notice a wrong unit or model name straight away. That is why people, not software, stay in charge of every technical detail.">
+        intro="Your readers are engineers, contractors and distributors. They notice a wrong unit or model name straight away. That is why I, not software, stay in charge of every technical detail, and your engineers have the final say.">
         <ul className="grid grid--3 risks" data-reveal>
           {d.risks.map(([title, text]) => (
             <li className="card" key={title}><h3>{title}</h3><p>{text}</p></li>

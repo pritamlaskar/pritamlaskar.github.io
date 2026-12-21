@@ -11,7 +11,7 @@ export const facts = [
 
 export const roles = [
   ['Industrial graphic designer', 'Carousels, spec cards, diagrams and before and after graphics, designed by hand to make a technical product easy to read.'],
-  ['Prompt engineer', 'A documented prompt system for the drafting stage, so routine work stays consistent. A person always reviews and finishes the result.'],
+  ['Prompt engineer', 'A documented prompt system for the drafting stage, so routine work stays consistent. I always review and finish the result myself.'],
   ['Automation specialist', 'Content calendars, approvals, asset libraries and reporting that run without anyone chasing.'],
   ['AI & digital strategy', 'A plain plan for what to publish, where tools can help, and where a person must decide.'],
 ];
@@ -26,7 +26,7 @@ export const checks = [
 
 export const risks = [
   ['Buyers read the numbers', 'Engineers, contractors and distributors check ratings, units and model names. One wrong figure costs the trust of the whole brand.'],
-  ['Tools are fast, people are accountable', 'Software can mix units or mislabel parts and still look polished. A person reads every graphic against your documents before it goes out.'],
+  ['Tools are fast, I stay accountable', 'Software can mix units or mislabel parts and still look polished. I read every graphic against your documents before it goes out.'],
   ['Your engineers stay in control', 'Engineers are busy. I ask short, specific questions and hand back a clear checklist to approve, not a pile of rework.'],
 ];
 
@@ -69,7 +69,7 @@ export const rsg = {
     ['Research first', 'A sourced research brief for every topic before any design starts.'],
     ['One brand system', 'Style, layout and terminology kept in one place, so every graphic stays on brand.'],
     ['Designed by hand, with tools where useful', 'Carousels, before and after images, spec cards and diagrams, finished and ready for each platform.'],
-    ['Checked by people, then shipped', 'Each graphic is read against the brief and RSG’s own materials, and reviewed with their team before it is published. A new set every month.'],
+    ['Checked by me, then shipped', 'I read each graphic against the brief and RSG’s own materials, and review it with their team before it is published. A new set every month.'],
   ],
   topics: ['Refrigerant transition', 'Controlled environment rooms', 'Retrofit kits', 'Remote monitoring'],
   tools: ['Prompt Engineering', 'Canva', 'Google Nano Banana', 'OpenAI Image 2.0', 'Adobe', 'Claude Code'],
@@ -110,7 +110,7 @@ export const approach = [
   ['Content', 'What you publish is clear, consistent and on brand, every time.'],
   ['Accuracy', 'Numbers, units and claims are checked against your sources before anything ships.'],
   ['Digital strategy', 'A written plan for what to say, where, and why, built on your products.'],
-  ['AI', 'A tool for routine work, never the decision maker. A person designs, checks and signs off.'],
+  ['AI', 'A tool for routine work, never the decision maker. I design and check every graphic, and your team signs off.'],
 ];
 
 export const steps = [
