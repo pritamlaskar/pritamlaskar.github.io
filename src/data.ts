@@ -99,9 +99,9 @@ export const shots = [
 ];
 
 export const sites = [
-  { file: 'aeris', tag: 'Website design · HVAC', title: 'Aeris Climate Systems', text: 'A technical B2B site for a climate and HVAC systems firm: clear system categories, performance figures and a calm, engineered look.' },
-  { file: 'dolphin', tag: 'Website design · Property services', title: 'Dolphin Property Services', text: 'A trust led corporate site for a property management company, with simple paths for residents, tenants and commercial clients.' },
-  { file: 'reliance', tag: 'Website design · B2B services', title: 'Reliance Property Services', text: 'A national B2B services site that explains each service line and who it is for, in plain language, at a glance.' },
+  { file: 'aeris', tag: 'Web design · HVAC · Concept', title: 'Aeris Climate Systems', text: 'A technical B2B site for an HVAC systems firm: a clear structure for systems and specs, with space for live monitoring data and enquiry handling.' },
+  { file: 'dolphin', tag: 'Web design · Property services', title: 'Dolphin Property Services', text: 'A corporate site with separate paths for residents, tenants and commercial clients, structured so forms and requests can feed straight into a team’s workflow.' },
+  { file: 'reliance', tag: 'Web design · B2B services', title: 'Reliance Property Services', text: 'A national B2B services site that explains each service line and who it is for, built around clear service pages, lead capture and vendor onboarding.' },
 ];
 
 export const appScreens = [['home', 'Home'], ['weekly-plan', 'Weekly plan'], ['onboarding', 'Onboarding'], ['shopping-list', 'Shopping list']];

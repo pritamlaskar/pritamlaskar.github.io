@@ -251,8 +251,8 @@ export default function Home() {
         <Gallery />
       </Section>
 
-      <Section id="more" label="Web design and product work" title="Beyond social graphics: websites and apps"
-        intro="The same habit of clear structure and careful detail, applied to websites and a mobile app. More projects are on my Behance profile.">
+      <Section id="more" label="Web and product systems" title="Design, integrations and automation behind the screen"
+        intro="Beyond content, I design websites and apps together with the systems that run them: CMS, forms, data flows and automated workflows. More projects are on my Behance profile.">
         <ul className="grid grid--3 sites" data-reveal>
           {d.sites.map((s) => (
             <li className="card site" key={s.file}>
@@ -263,9 +263,9 @@ export default function Home() {
         </ul>
         <div className="app card" data-reveal>
           <div className="app__copy">
-            <p className="site__tag">Product design · Mobile app</p>
+            <p className="site__tag">Product design · Mobile app · User flows</p>
             <h3>Vegan Meal Planner app</h3>
-            <p>A mobile app that helps people plan a week of meals and build the shopping list, designed from first launch through to subscription. I mapped the user flow, then designed each screen.</p>
+            <p>A mobile app for planning a week of meals and building the shopping list. I mapped the user flow and data it needs (preferences, plans, lists, subscription), then designed each screen from onboarding to checkout.</p>
             <div className="actions">
               <a className="btn btn--outline btn--sm" href={d.BEHANCE_APP} target="_blank" rel="noopener">View the full case ↗</a>
               <a className="btn btn--outline btn--sm" href={d.BEHANCE} target="_blank" rel="noopener">All work on Behance ↗</a>
