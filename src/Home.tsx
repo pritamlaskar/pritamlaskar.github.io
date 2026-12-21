@@ -164,7 +164,7 @@ export default function Home() {
         <div className="wrap hero__in">
           <div className="hero__copy">
             <p className="pill">HVAC · Refrigeration · Industrial</p>
-            <h1>Technical social content for industrial brands, <em>designed to be right.</em></h1>
+            <h1>Technical social content for industrial brands, <em>designed to be accurate.</em></h1>
             <p className="intro">I’m an industrial graphic designer, prompt engineer and automation specialist. I design accurate social media graphics for HVAC, refrigeration and industrial manufacturers. Every graphic is designed, read and checked by a person against your specs. Tools and AI only speed up the routine parts.</p>
             <p className="partner">Your partner for <b>content</b>, <b>accuracy</b>, <b>digital strategy</b> and <b>AI</b>.</p>
             <div className="actions">
