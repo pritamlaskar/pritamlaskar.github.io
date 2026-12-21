@@ -83,10 +83,9 @@ function Solutions() {
 }
 
 function Gallery() {
-  const [month, setMonth] = useState('All');
   const [open, setOpen] = useState<number | null>(null);
   const dialog = useRef<HTMLDialogElement>(null);
-  const shown = d.shots.filter((s) => month === 'All' || s.month === month);
+  const shown = d.shots;
 
   useEffect(() => {
     const el = dialog.current;
@@ -101,12 +100,7 @@ function Gallery() {
   return (
     <div className="gallery">
       <div className="gallery__bar" data-reveal>
-        <div className="filters" role="group" aria-label="Filter by month">
-          {d.months.map((m) => (
-            <button key={m} aria-pressed={m === month} onClick={() => setMonth(m)}>{m}</button>
-          ))}
-        </div>
-        <p className="gallery__count">{shown.length} of {d.shots.length} selected graphics · tap one to enlarge</p>
+        <p className="gallery__count">Selected graphics, September to November 2026 · tap one to enlarge</p>
       </div>
 
       <ul className="shots">
@@ -146,17 +140,6 @@ const Tags = ({ items }: { items: string[] }) => (
   <ul className="tags">{items.map((t) => <li key={t}>{t}</li>)}</ul>
 );
 
-const Records = ({ items }: { items: string[][] }) => (
-  <ul className="records">
-    {items.map(([title, text, when]) => (
-      <li key={title}>
-        <div><h4>{title}</h4><p>{text}</p></div>
-        <span>{when}</span>
-      </li>
-    ))}
-  </ul>
-);
-
 export default function Home() {
   const calendar = useRef<HTMLDivElement>(null);
   useReveal();
@@ -182,7 +165,7 @@ export default function Home() {
           <div className="hero__copy">
             <p className="pill">HVAC · Refrigeration · Industrial</p>
             <h1>Technical social content for industrial brands, <em>designed to be right.</em></h1>
-            <p className="intro">I’m an industrial graphic designer, prompt engineer and automation specialist. I design accurate social media graphics for HVAC, refrigeration and industrial manufacturers, and build the AI assisted workflow that keeps every post on brand and checked against your specs.</p>
+            <p className="intro">I’m an industrial graphic designer, prompt engineer and automation specialist. I design accurate social media graphics for HVAC, refrigeration and industrial manufacturers. Every graphic is designed, read and checked by a person against your specs. Tools and AI only speed up the routine parts.</p>
             <p className="partner">Your partner for <b>content</b>, <b>accuracy</b>, <b>digital strategy</b> and <b>AI</b>.</p>
             <div className="actions">
               <a className="btn btn--primary" href="#book">Book a 15 minute call</a>
@@ -218,8 +201,8 @@ export default function Home() {
         </div>
       </section>
 
-      <Section id="roles" label="What I do" title="Four disciplines, one accurate output"
-        intro="Industrial marketing needs design that reads clearly, AI that stays in line, processes that run on time, and a plan behind it all. I cover each, so nothing gets lost between specialists.">
+      <Section id="roles" label="What I do" title="Four disciplines, one careful pair of hands"
+        intro="Industrial marketing needs design that reads clearly, tools that stay in line, processes that run on time, and a plan behind it all. I cover each myself, so nothing gets lost between specialists.">
         <ul className="grid grid--4 roles" data-reveal>
           {d.roles.map(([title, text], i) => (
             <li className="card" key={title}>
@@ -232,7 +215,7 @@ export default function Home() {
       </Section>
 
       <Section id="accuracy" label="Why accuracy" title="One wrong number costs more than a missed post" tone="tint"
-        intro="Your readers are engineers, contractors and distributors. They notice a wrong unit or model name straight away, and AI makes that mistake easy to publish.">
+        intro="Your readers are engineers, contractors and distributors. They notice a wrong unit or model name straight away. That is why people, not software, stay in charge of every technical detail.">
         <ul className="grid grid--3 risks" data-reveal>
           {d.risks.map(([title, text]) => (
             <li className="card" key={title}><h3>{title}</h3><p>{text}</p></li>
@@ -245,7 +228,7 @@ export default function Home() {
         <Solutions />
       </Section>
 
-      <Section id="rsg" label="Case study" title="Refrigerated Solutions Group: accurate content, every month" tone="tint"
+      <Section id="rsg" label="Industrial Content Design Experience" title="Refrigerated Solutions Group: accurate content, every month" tone="tint"
         intro={d.rsg.intro}>
         <div className="case" data-reveal>
           <ol className="case__steps">
@@ -254,7 +237,11 @@ export default function Home() {
             ))}
           </ol>
           <aside className="case__side">
-            <p className="case__meta"><a href={d.rsg.url} target="_blank" rel="noopener">{d.rsg.name}</a><br />{d.rsg.role} · {d.rsg.when}</p>
+            <div className="case__brand">
+              <img src="/assets/logos/rsg.jpg" alt="RSG logo" width="56" height="56" />
+              <p className="case__meta"><a href={d.rsg.url} target="_blank" rel="noopener">{d.rsg.name}</a><br />{d.rsg.role} · {d.rsg.when}</p>
+            </div>
+            <a className="btn btn--outline btn--sm case__li" href={d.RSG_LINKEDIN} target="_blank" rel="noopener">RSG on LinkedIn ↗</a>
             <h4>Topics covered</h4>
             <Tags items={d.rsg.topics} />
             <h4>Tools</h4>
@@ -265,7 +252,7 @@ export default function Home() {
       </Section>
 
       <Section id="approach" label="How I work" title="A partner for content, accuracy, digital strategy and AI" tone="dark"
-        intro="I do not sell follower counts or promise leads. I take care of what I can control: content that is accurate, consistent and on brand, published on time, with a plan behind it.">
+        intro="I do not sell follower counts or promise leads. I take care of what I can control: content that is accurate, consistent and on brand, published on time, with a plan behind it. I work like a member of your team, not a black box.">
         <ul className="grid grid--4 pillars" data-reveal>
           {d.approach.map(([title, text]) => (
             <li key={title}><h3>{title}</h3><p>{text}</p></li>
@@ -286,7 +273,7 @@ export default function Home() {
       </Section>
 
       <Section id="experience" label="Experience" title="Content, data and operations, all built on accuracy" tone="tint"
-        intro="Most recently industrial content for a refrigeration manufacturer. Before that, years in data, automation and operations, from a YC backed startup to one of Ireland’s biggest retailers. Scholarship recipient at University College Dublin, Ireland.">
+        intro="Most recently industrial content for a refrigeration manufacturer. Before that, years in data, automation and operations, from a YC backed startup to one of Ireland’s biggest retailers.">
         <ol className="jobs">
           {d.jobs.map((job) => {
             const org = d.companies[job.org];
@@ -309,7 +296,7 @@ export default function Home() {
         <a className="btn btn--outline" href={d.LINKEDIN} target="_blank" rel="noopener">Full profile on LinkedIn</a>
       </Section>
 
-      <Section id="skills" label="Skills & background" title="The full toolkit, built around your products">
+      <Section id="skills" label="Skills" title="The toolkit behind the work">
         <div className="grid grid--3">
           {d.skills.map(([name, items]) => (
             <div className="card" key={name} data-reveal>
@@ -317,10 +304,6 @@ export default function Home() {
               <Tags items={items} />
             </div>
           ))}
-        </div>
-        <div className="grid grid--2 background">
-          <div><h3>Education</h3><Records items={d.education} /></div>
-          <div><h3>Certifications</h3><Records items={d.certifications} /></div>
         </div>
       </Section>
 
@@ -331,10 +314,10 @@ export default function Home() {
             <figcaption>Bangkok · Remote</figcaption>
           </figure>
           <div>
-            <p>I’m Pritam, an independent industrial graphic designer and automation specialist, working with teams in the US, UK and Europe.</p>
+            <p>I’m Pritam, an independent industrial graphic designer and automation specialist, working directly with teams in the US, UK and Europe.</p>
             <p>Industrial marketing has a different standard. The people reading your posts are engineers, contractors and distributors, and they notice when a number, a unit or a part name is off. I design for that reader.</p>
-            <p>My background is content, data and digital strategy, across Tesco Ireland, the United Nations, a YC backed startup and Crimson Education. That work taught me to treat accuracy as a process. Then AI arrived, and I learned both what it does brilliantly and where it needs a person checking.</p>
-            <p>Today I combine the two. Design and prompt engineering to produce graphics quickly, automation to keep the process steady, and a review step so nothing technical goes out unchecked. Most recently that meant a monthly content engine for Refrigerated Solutions Group, a commercial refrigeration manufacturer.</p>
+            <p>My background is content, data and digital strategy, across Tesco Ireland, the United Nations, a YC backed startup and Crimson Education. That work taught me to treat accuracy as a process, and to ask people who know the product before anything is published. AI arrived later. I use it where it saves time, and I know where it must not be trusted.</p>
+            <p>Today I design the graphics myself, use prompt engineering and automation for the repetitive work, and keep a human review step so nothing technical goes out unchecked. Most recently that meant a monthly content process for Refrigerated Solutions Group, a commercial refrigeration manufacturer, built on regular conversations with their team.</p>
             <h3>Easy to work with</h3>
             <p>Based in Bangkok and working across US, UK and European time zones. Pay in USD, EUR or GBP via PayPal, Wise or local bank transfer. Details are shared securely on your invoice.</p>
           </div>

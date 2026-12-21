@@ -195,6 +195,10 @@ h3 { font-size: 1.12rem; }
 .case__meta { padding-bottom: 14px; border-bottom: 1px solid var(--line); font-weight: 600; font-size: .95rem; }
 .case__meta br + * { color: var(--muted); }
 .case__side h4 { margin: 16px 0 8px; color: var(--muted); font: 400 .72rem var(--mono); letter-spacing: .1em; text-transform: uppercase; }
+.case__brand { display: flex; align-items: center; gap: 14px; margin-bottom: 4px; }
+.case__brand img { width: 56px; height: 56px; border-radius: 8px; object-fit: cover; border: 1px solid var(--line); flex: none; }
+.case__brand .case__meta { padding-bottom: 0; border: 0; }
+.case__li { margin-top: 14px; }
 .gallery__bar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px; margin-bottom: 22px; }
 .filters { display: flex; flex-wrap: wrap; gap: 8px; }
 .filters button { padding: 8px 16px; border: 1px solid var(--line); border-radius: 4px; background: #fff; color: var(--ink); font: 500 .82rem var(--mono); letter-spacing: .04em; cursor: pointer; transition: background-color .2s, border-color .2s, color .2s; }

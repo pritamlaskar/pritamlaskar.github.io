@@ -1,4 +1,5 @@
 export const LINKEDIN = 'https://www.linkedin.com/in/pritamlaskar/';
+export const RSG_LINKEDIN = 'https://www.linkedin.com/company/refsg/home/';
 
 export const facts = [
   ['HVAC & refrigeration', 'my focus'],
@@ -7,10 +8,10 @@ export const facts = [
 ];
 
 export const roles = [
-  ['Industrial graphic designer', 'Carousels, spec cards, diagrams and before and after graphics that make a technical product easy to read.'],
-  ['Prompt engineer', 'A master prompt system that keeps AI assisted graphics on brand, consistent and repeatable, whoever runs it.'],
+  ['Industrial graphic designer', 'Carousels, spec cards, diagrams and before and after graphics, designed by hand to make a technical product easy to read.'],
+  ['Prompt engineer', 'A documented prompt system for the drafting stage, so routine work stays consistent. A person always reviews and finishes the result.'],
   ['Automation specialist', 'Content calendars, approvals, asset libraries and reporting that run without anyone chasing.'],
-  ['AI & digital strategy', 'Where AI helps, where a person must decide, and a content plan built on accuracy.'],
+  ['AI & digital strategy', 'A plain plan for what to publish, where tools can help, and where a person must decide.'],
 ];
 
 export const checks = [
@@ -23,8 +24,8 @@ export const checks = [
 
 export const risks = [
   ['Buyers read the numbers', 'Engineers, contractors and distributors check ratings, units and model names. One wrong figure costs the trust of the whole brand.'],
-  ['AI is fast, and confidently wrong', 'Generated graphics can mix units, mislabel parts or invent details. Unchecked, they look polished and say the wrong thing.'],
-  ['Review should not be a bottleneck', 'Engineers are busy. A good process hands them a short, clear checklist, not a pile of rework.'],
+  ['Tools are fast, people are accountable', 'Software can mix units or mislabel parts and still look polished. A person reads every graphic against your documents before it goes out.'],
+  ['Your engineers stay in control', 'Engineers are busy. I ask short, specific questions and hand back a clear checklist to approve, not a pile of rework.'],
 ];
 
 /** Illustrative spec card for the accuracy demo. Not a real product. */
@@ -41,8 +42,8 @@ export const services = [
   { problem: 'We need accurate posts, every month', title: 'Technical graphics people read at a glance',
     text: 'Carousels, spec cards, before and after images, diagrams and product explainers, designed for LinkedIn, Instagram and Facebook in your brand.',
     tools: 'Adobe · Canva · Figma', ins: ['Spec sheets', 'Manuals and CAD', 'Product photos'], outs: ['Carousels', 'Spec cards', 'Diagrams'] },
-  { problem: 'Our AI graphics never look like ours', title: 'A master prompt system for your brand',
-    text: 'One documented system for style, layout, terminology and rules, so every AI assisted graphic lands on brand, whoever produces it.',
+  { problem: 'Our content looks different every time', title: 'A brand system you can reuse',
+    text: 'One documented system for style, layout, terminology and rules. Where AI is used, it only drafts inside that system, and a designer finishes and checks the result.',
     tools: 'Claude · OpenAI Image · Google Nano Banana', ins: ['Brand guide', 'Approved terms', 'Past posts'], outs: ['Locked style', 'Reusable prompts', 'Consistent output'] },
   { problem: 'We cannot risk a wrong spec on social', title: 'Every graphic checked against your sources',
     text: 'A research brief per topic, a pre publish checklist for units, ratings, model names and claims, and a clear sign off from your engineer or product team.',
@@ -50,8 +51,8 @@ export const services = [
   { problem: 'Content planning is manual and slow', title: 'A content process that runs itself',
     text: 'Calendars, approvals, reminders, a shared asset library for distributors and dealers, and reporting, connected to the tools you already use.',
     tools: 'n8n · Make · Zapier · Python', ins: ['Topic list', 'Approvals', 'Asset folders'], outs: ['Monthly calendar', 'Reminders sent', 'Library kept tidy'] },
-  { problem: 'We do not know where AI fits', title: 'A clear plan for content, AI and your digital presence',
-    text: 'What to publish and why, where AI genuinely helps, where a person must decide, and how to keep the message consistent across LinkedIn, your website and sales material.',
+  { problem: 'We are unsure where AI belongs, if at all', title: 'A clear plan for content and your digital presence',
+    text: 'What to publish and why, where tools genuinely help, where a person must decide, and how to keep the message consistent across LinkedIn, your website and sales material.',
     tools: 'Strategy · process mapping · documentation', ins: ['Audience', 'Product lines', 'Current channels'], outs: ['Content pillars', 'Rules for AI use', 'A written roadmap'] },
 ];
 
@@ -61,18 +62,16 @@ export const rsg = {
   role: 'Digital Content & Strategy',
   where: 'Remote · Freelance',
   when: 'Aug 2026 to Present',
-  intro: 'RSG is a commercial refrigeration manufacturer with several walk-in and refrigeration product lines. I built and run a repeatable, AI assisted content engine for them: every topic researched, every graphic designed on brand and checked before it goes out.',
+  intro: 'RSG is a commercial refrigeration manufacturer with several walk-in and refrigeration product lines. I run a repeatable monthly content process for them: every topic researched, every graphic designed on brand and checked with their team before it goes out.',
   steps: [
     ['Research first', 'A sourced research brief for every topic before any design starts.'],
-    ['One master prompt system', 'Style, layout and terminology locked in one system, so every graphic stays on brand.'],
-    ['Designed and produced', 'Carousels, before and after images, spec cards and diagrams, ready for each platform.'],
-    ['Checked, then shipped', 'Each graphic is checked against the brief and RSG’s own materials before it is published. A new set every month.'],
+    ['One brand system', 'Style, layout and terminology kept in one place, so every graphic stays on brand.'],
+    ['Designed by hand, with tools where useful', 'Carousels, before and after images, spec cards and diagrams, finished and ready for each platform.'],
+    ['Checked by people, then shipped', 'Each graphic is read against the brief and RSG’s own materials, and reviewed with their team before it is published. A new set every month.'],
   ],
   topics: ['Refrigerant transition', 'Controlled environment rooms', 'Retrofit kits', 'Remote monitoring'],
   tools: ['Prompt Engineering', 'Canva', 'Google Nano Banana', 'OpenAI Image 2.0', 'Adobe', 'Claude Code'],
 };
-
-export const months = ['All', 'September', 'October', 'November'];
 
 export const shots = [
   { file: 'sep-deadline-timeline', month: 'September', format: 'Timeline', title: 'The major deadline is no longer 2026',
@@ -101,19 +100,19 @@ export const approach = [
   ['Content', 'What you publish is clear, consistent and on brand, every time.'],
   ['Accuracy', 'Numbers, units and claims are checked against your sources before anything ships.'],
   ['Digital strategy', 'A written plan for what to say, where, and why, built on your products.'],
-  ['AI', 'Used where it saves time, with a person checking what matters.'],
+  ['AI', 'A tool for routine work, never the decision maker. A person designs, checks and signs off.'],
 ];
 
 export const steps = [
-  ['A free call', 'You tell me what you publish today, who reads it and what must never be wrong. I tell you honestly what I can take on.'],
+  ['A free call', 'You tell me what you publish today, who reads it and what must never be wrong. I listen first, then tell you honestly what I can take on.'],
   ['Sources and style', 'I gather your spec sheets, brand guide, approved terminology and past posts, and we agree the review checklist.'],
-  ['Build the system', 'Templates, a master prompt system and an approval flow, tested on a small first batch that you review.'],
+  ['Build the system', 'Templates, a brand and prompt system and an approval flow, tested on a small first batch that you review.'],
   ['A monthly run', 'A checked set of graphics each month, a record of sources, and notes for your team so it keeps working.'],
 ];
 
 export const jobs = [
   { role: 'Digital Content & Strategy', org: 0, when: 'Aug 2026 to Present', where: 'Remote · Freelance',
-    text: 'Built and run a repeatable, AI assisted content engine for a commercial refrigeration manufacturer: sourced research for each topic, a master design prompt system that keeps every graphic on brand, and a monthly run of carousels, before and after images, spec cards and diagrams.',
+    text: 'Run a repeatable monthly content process for a commercial refrigeration manufacturer: sourced research for each topic, a brand system that keeps every graphic consistent, and a monthly set of carousels, before and after images, spec cards and diagrams, designed and checked with their team.',
     tools: ['Prompt Engineering', 'Canva', 'Google Nano Banana', 'OpenAI Image 2.0', 'Adobe', 'Claude Code'] },
   { role: 'Data & Automation Engineer', org: 1, when: 'Jul 2026 to Present', where: 'Remote · Shanghai, China',
     text: 'Build and maintain automated data workflows that collect, check and report on information for the team. Run quality checks on operational data to catch and fix inconsistencies, and work with product teams to turn requirements into repeatable processes and dashboards.',
@@ -138,20 +137,10 @@ export const skills: [string, string[]][] = [
   ['Motion and video', ['Remotion', 'Kling', 'Runway', 'ElevenLabs']],
 ];
 
-export const education = [
-  ['University College Dublin', 'Master’s, Information Systems. Scholarship recipient.', '2023 to 2024'],
-  ['All India Management Association', 'Associate’s degree, Data Analytics.', '2022 to 2023'],
-  ['Manipal University Jaipur', 'Bachelor’s degree, Business.', '2019 to 2022'],
-];
-
-export const certifications = [
-  ['Data Visualization with Tableau', 'University of California, Davis.', '2022'],
-  ['Strategy Consulting Virtual Experience', 'Boston Consulting Group (BCG).', '2020'],
-];
-
 export const faqs = [
   ['Do you need to understand our products first?', 'I learn from your documents: spec sheets, manuals, brand guide and past posts. I do not pretend to be your engineer, so a person on your side signs off technical claims. My job is to make that review short and clear.'],
-  ['Will AI made graphics have mistakes?', 'Sometimes. AI can mix units, mislabel parts or invent details. That is why every graphic goes through a checklist against your sources, and anything technical is approved by your team before it is published.'],
+  ['Is everything made by AI?', 'No. I design the graphics myself in tools like Adobe and Canva. AI is used only for routine drafting and speed, never for technical claims, and you can ask for none at all. Every graphic is read against your sources, and your team approves anything technical before it is published.'],
+  ['Will this replace our designers or engineers?', 'No. It is meant to take repetitive work off their desks and keep their time for judgement. Your engineers still decide what is correct.'],
   ['Which industries do you work in?', 'HVAC, commercial and industrial refrigeration, and related industrial firms: manufacturers, distributors and service businesses.'],
   ['Which platforms do you design for?', 'LinkedIn, Instagram and Facebook, plus presentations and sales material, built in each platform’s formats.'],
   ['Are you an agency?', 'No. I am an independent specialist, so you work directly with the person who designs and builds your system. I do not sell follower counts or guaranteed leads. I focus on accurate, consistent, on brand content and a process that keeps it that way.'],
