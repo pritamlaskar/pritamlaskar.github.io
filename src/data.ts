@@ -142,7 +142,10 @@ export const skills: [string, string[]][] = [
   ['Industrial graphic design', ['Adobe Creative Cloud', 'Canva', 'Figma', 'Carousels', 'Spec cards', 'Diagrams and infographics', 'Before and after images', 'Brand systems']],
   ['Prompt engineering', ['Master prompt systems', 'Claude', 'OpenAI Image 2.0', 'Google Nano Banana', 'Gemini', 'Claude Code']],
   ['Automation', ['n8n', 'Make', 'Zapier', 'Python', 'REST APIs', 'Webhooks', 'Airtable', 'Git/GitHub']],
-  ['AI & digital strategy', ['Content strategy', 'LinkedIn content', 'AI usage rules', 'Process mapping', 'Documentation', 'Contentful', 'WordPress']],
+  ['AI & digital strategy', ['Content strategy', 'LinkedIn content', 'AI usage rules', 'Process mapping', 'Documentation']],
+  ['Web design and front end', ['Website design', 'UI/UX design', 'Figma', 'HTML', 'CSS', 'JavaScript', 'TypeScript', 'React', 'Vite']],
+  ['Backend', ['Python', 'SQL', 'Supabase', 'Snowflake', 'REST APIs', 'GitHub Actions']],
+  ['CMS and e-commerce', ['Contentful', 'WordPress', 'Shopify', 'Salesforce']],
   ['Data and reporting', ['SQL', 'Snowflake', 'Power BI', 'Tableau', 'Databricks', 'Algolia']],
   ['Motion and video', ['Remotion', 'Kling', 'Runway', 'ElevenLabs']],
 ];
