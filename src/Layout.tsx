@@ -3,7 +3,7 @@ import { LINKEDIN } from './data';
 
 const links = [
   ['#services', 'Services'],
-  ['#rsg', 'RSG work'],
+  ['#rsg', 'Client Work'],
   ['#process', 'Process'],
   ['#experience', 'Experience'],
   ['#about', 'About'],

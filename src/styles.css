@@ -4,7 +4,7 @@
   --blue-soft: #e6f0fc;
   --navy: #071c33;
   --ink: #0b1b2b;
-  --muted: #475a6d;
+  --muted: #1c2b3a;
   --line: #d3dee9;
   --frost: #f2f6fa;
   --signal: #d9480f;
@@ -21,7 +21,7 @@
 
 *, *::before, *::after { box-sizing: border-box; }
 html { overflow-x: clip; scroll-behavior: smooth; scroll-padding-top: 72px; -webkit-text-size-adjust: 100%; }
-body { margin: 0; overflow-x: clip; background: #fff; color: var(--ink); font: 16px/1.65 "IBM Plex Sans", system-ui, -apple-system, "Segoe UI", sans-serif; -webkit-font-smoothing: antialiased; }
+body { margin: 0; overflow-x: clip; background: #fff; color: var(--ink); font: 17px/1.7 "IBM Plex Sans", system-ui, -apple-system, "Segoe UI", sans-serif; -webkit-font-smoothing: antialiased; }
 h1, h2, h3, h4 { margin: 0; line-height: 1.18; letter-spacing: -.02em; font-weight: 600; }
 p, ul, ol, dl, dd, figure { margin: 0; padding: 0; }
 ul, ol { list-style: none; }
@@ -275,6 +275,7 @@ h3 { font-size: 1.12rem; }
 .footer__top p { color: #fff; font-size: clamp(1.3rem, 2.4vw, 2rem); font-weight: 600; letter-spacing: -.02em; }
 .footer__in { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 14px; padding-block: 24px; font-size: .86rem; }
 .footer a { color: #c3d1e0; }
+.footer .btn--light { color: var(--navy); }
 .footer__links { display: flex; gap: 22px; }
 
 /* privacy policy (markup lives in privacy-body.html) */

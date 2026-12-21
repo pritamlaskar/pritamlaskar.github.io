@@ -219,7 +219,7 @@ export default function Home() {
             <p className="partner">Your partner for <b>content</b>, <b>accuracy</b>, <b>digital strategy</b> and <b>AI</b>.</p>
             <div className="actions">
               <a className="btn btn--primary" href="#book">Book a 15 minute call</a>
-              <a className="btn btn--outline" href="#rsg">See the RSG work</a>
+              <a className="btn btn--outline" href="#rsg">See the client work</a>
             </div>
             <p className="note">Free call · No pitch · NDA on request</p>
           </div>
@@ -367,7 +367,7 @@ export default function Home() {
           <div>
             <p>I’m Pritam, an independent industrial graphic designer and automation specialist, working with teams in the US, UK and Europe.</p>
             <p>Industrial marketing has a different standard. The people reading your posts are engineers, contractors and distributors, and they notice when a number, a unit or a part name is off. I design for that reader.</p>
-            <p>My background is data and operations: Tesco Ireland, Centra, the United Nations, a YC backed startup and Crimson Education. That work taught me to treat accuracy as a process. Then AI arrived, and I learned both what it does brilliantly and where it needs a person checking.</p>
+            <p>My background is content, data and digital strategy, across Tesco Ireland, the United Nations, a YC backed startup and Crimson Education. That work taught me to treat accuracy as a process. Then AI arrived, and I learned both what it does brilliantly and where it needs a person checking.</p>
             <p>Today I combine the two. Design and prompt engineering to produce graphics quickly, automation to keep the process steady, and a review step so nothing technical goes out unchecked. Most recently that meant a monthly content engine for Refrigerated Solutions Group, a commercial refrigeration manufacturer.</p>
             <h3>Easy to work with</h3>
             <p>Based in Bangkok and working across US, UK and European time zones. Pay in USD, EUR or GBP via PayPal, Wise or local bank transfer. Details are shared securely on your invoice.</p>

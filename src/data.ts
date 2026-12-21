@@ -2,7 +2,7 @@ export const LINKEDIN = 'https://www.linkedin.com/in/pritamlaskar/';
 
 export const facts = [
   ['HVAC & refrigeration', 'my focus'],
-  ['70+ graphics', 'for RSG, September to December 2026'],
+  ['60+ graphics', 'for RSG, September to November 2026'],
   ['US · UK · EU', 'timezone overlap'],
 ];
 
@@ -40,7 +40,6 @@ export const companies = [
   { name: 'Crimson Education', url: 'https://www.crimsoneducation.org/', logo: '/assets/logos/crimson.jpg', tag: 'Unicorn' },
   { name: 'Weekday', url: 'https://www.weekday.works/', logo: '/assets/logos/weekday.jpg', tag: 'YC W21' },
   { name: 'Tesco Ireland', url: 'https://www.tesco.ie/', logo: '/assets/logos/tesco.jpg' },
-  { name: 'Centra', url: 'http://centra.ie/', logo: '/assets/logos/centra.jpg' },
   { name: 'United Nations Volunteers', url: 'https://www.unv.org/', logo: '/assets/logos/unv.svg' },
 ];
 
@@ -67,7 +66,7 @@ export const rsg = {
   url: 'https://refsg.com/',
   role: 'Digital Content & Strategy',
   where: 'Remote · Freelance',
-  when: 'Aug 2026 to Dec 2026',
+  when: 'Aug 2026 to Present',
   intro: 'RSG is a commercial refrigeration manufacturer with several walk-in and refrigeration product lines. I built and run a repeatable, AI assisted content engine for them: every topic researched, every graphic designed on brand and checked before it goes out.',
   steps: [
     ['Research first', 'A sourced research brief for every topic before any design starts.'],
@@ -75,11 +74,11 @@ export const rsg = {
     ['Designed and produced', 'Carousels, before and after images, spec cards and diagrams, ready for each platform.'],
     ['Checked, then shipped', 'Each graphic is checked against the brief and RSG’s own materials before it is published. A new set every month.'],
   ],
-  topics: ['Refrigerant transition', 'Controlled environment rooms', 'Retrofit kits', 'Remote monitoring', 'NAFEM 2027'],
+  topics: ['Refrigerant transition', 'Controlled environment rooms', 'Retrofit kits', 'Remote monitoring'],
   tools: ['Prompt Engineering', 'Canva', 'Google Nano Banana', 'OpenAI Image 2.0', 'Adobe', 'Claude Code'],
 };
 
-export const months = ['All', 'September', 'October', 'November', 'December'];
+export const months = ['All', 'September', 'October', 'November'];
 
 export const shots = [
   { file: 'sep-deadline-timeline', month: 'September', format: 'Timeline', title: 'The major deadline is no longer 2026',
@@ -102,14 +101,6 @@ export const shots = [
     alt: 'Thermal style render of a walk-in cooler with heat loss glowing red, titled “The cost you cannot see”, about poor insulation draining energy.' },
   { file: 'nov-retrofit-keep-the-box', month: 'November', format: 'Product', title: 'Keep the box and swap the system',
     alt: 'Product graphic “Keep the box and swap the system” showing the Capsule Pak ECO Retrofit Kit above a walk-in ceiling.' },
-  { file: 'nov-retrofit-half-the-energy', month: 'November', format: 'Product', title: 'Reduce your energy usage by half',
-    alt: 'Product graphic “Reduce your energy usage by half” for the Capsule Pak ECO Retrofit Kit, with four benefit icons and a footnote.' },
-  { file: 'dec-nafem-80-years', month: 'December', format: 'Event', title: '80 years of building cold',
-    alt: 'Event graphic marking the 80th anniversary of Norlake ahead of The NAFEM Show 2027, with three icons for panel, refrigeration and plants.' },
-  { file: 'dec-nafem-walk-in-family', month: 'December', format: 'Product line', title: 'Which Norlake walk-in fits your project?',
-    alt: 'Graphic “Which Norlake walk-in fits your project?” showing four walk-in product families: Kold Locker, Fast-Trak, Fineline and Ready-Bilt.' },
-  { file: 'dec-nafem-keep-the-box', month: 'December', format: 'Aftermarket', title: 'Keep the box. Replace the refrigeration.',
-    alt: 'Aftermarket graphic “Keep the box. Replace the refrigeration.” about the Capsule Pak ECO Retrofit Kit.' },
 ];
 
 export const approach = [
@@ -127,24 +118,21 @@ export const steps = [
 ];
 
 export const jobs = [
-  { role: 'Digital Content & Strategy', org: 0, when: 'Aug 2026 to Dec 2026', where: 'Remote · Freelance',
+  { role: 'Digital Content & Strategy', org: 0, when: 'Aug 2026 to Present', where: 'Remote · Freelance',
     text: 'Built and run a repeatable, AI assisted content engine for a commercial refrigeration manufacturer: sourced research for each topic, a master design prompt system that keeps every graphic on brand, and a monthly run of carousels, before and after images, spec cards and diagrams.',
     tools: ['Prompt Engineering', 'Canva', 'Google Nano Banana', 'OpenAI Image 2.0', 'Adobe', 'Claude Code'] },
   { role: 'Data & Automation Engineer', org: 1, when: 'Jul 2026 to Present', where: 'Remote · Shanghai, China',
     text: 'Build and maintain automated data workflows that collect, check and report on information for the team. Run quality checks on operational data to catch and fix inconsistencies, and work with product teams to turn requirements into repeatable processes and dashboards.',
     tools: ['n8n', 'SQL', 'Python', 'Claude Code', 'Contentful', 'Algolia', 'Snowflake', 'Replit', 'Salesforce', 'React', 'TypeScript', 'JavaScript', 'CSS'] },
-  { role: 'Founder’s Office, Data Operations', org: 2, when: 'Jan 2025 to Jul 2026', where: 'Remote · San Francisco, United States',
-    text: 'Worked directly with the founders to design how data flows in, gets checked and gets reported, with clear quality rules, access control and regular backups. Defined structured data setups and reporting standards so product and operations teams could rely on the numbers.',
-    tools: ['Airtable', 'Python', 'JavaScript', 'Claude Code'] },
-  { role: 'Tech Support Specialist', org: 3, when: 'Dec 2023 to Dec 2024', where: 'On-site · Dublin, Ireland',
+  { role: 'Founder’s Office', org: 2, when: 'Jan 2025 to Jul 2026', where: 'Remote · San Francisco, United States',
+    text: 'Worked directly with the founders to map how work and data move through the company, and turned that into process maps, workflow charts and technical SOPs. Wrote automation guidelines and technical documentation covering data quality rules, access control and regular backups, and defined structured data setups and reporting standards so product and operations teams could rely on the numbers.',
+    tools: ['Process mapping', 'Technical SOPs', 'Workflow charts', 'Technical writing', 'Airtable', 'Python', 'JavaScript', 'Claude Code'] },
+  { role: 'MIS Engineer', org: 3, when: 'Dec 2023 to Dec 2024', where: 'On-site · Dublin, Ireland',
     text: 'Reviewed large volumes of operational and inventory data, flagging errors and inconsistencies against quality standards. Worked with IT and operations teams to fix data problems and keep information accurate and available.',
     tools: ['Excel', 'Python', 'JavaScript', 'Power BI'] },
-  { role: 'Business Operations Specialist', org: 4, when: 'Sep 2023 to Nov 2023', where: 'On-site · Dublin, Ireland',
-    text: 'Produced regular reports on stock levels, sales performance and operational issues, and worked with senior leadership to keep data and daily workflows accurate and consistent.',
-    tools: ['Excel', 'Reporting', 'Canva', 'Power BI'] },
-  { role: 'Project Support, Data & Digital Strategy', org: 5, when: 'Jun 2020 to Feb 2021', where: 'Remote · Yaoundé, Cameroon',
-    text: 'Collected, cleaned and managed data for digital strategy projects, prepared summaries and visual reports for stakeholders, and wrote step by step procedures for managing data with clear quality standards.',
-    tools: ['Excel', 'Canva', 'Documentation'] },
+  { role: 'Content & Digital Project Support', org: 4, when: 'Jun 2020 to Feb 2021', where: 'Remote · Yaoundé, Cameroon',
+    text: 'Supported digital strategy projects from start to finish: produced written content and visual reports for stakeholders, designed summaries and graphics in Canva, wrote step by step SOPs with clear quality standards, and coordinated project tasks and data so deliverables stayed on schedule.',
+    tools: ['Content production', 'Design', 'SOPs', 'Project management', 'Canva', 'Excel'] },
 ];
 
 export const skills: [string, string[]][] = [
