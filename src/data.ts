@@ -25,12 +25,12 @@ export const flow = [
 ];
 
 export const audiences = [
-  { title: 'Builders and design-build firms', tag: 'Integrations · dashboards',
-    text: 'Enquiries, estimates, schedules and budgets often sit in separate tools. I connect them and show where every project stands.',
-    points: ['Lead to project handover without retyping', 'Budget and timeline dashboards', 'Client and trade partner updates', 'Clean, consistent records'] },
-  { title: 'Industrial manufacturers', tag: 'Content · product data',
-    text: 'HVAC, refrigeration and other technical brands need content that engineers trust, and a process that keeps it coming.',
-    points: ['Technical graphics checked against your specs', 'Content calendar and approvals', 'Asset libraries for distributors', 'Product data kept consistent'] },
+  { title: 'Builders and design-build firms', tag: 'Automation · dashboards · content',
+    text: 'Enquiries, estimates, schedules and budgets often sit in separate tools. I connect them, show where every project stands and help you present the work.',
+    points: ['Lead to project handover without retyping', 'Budget and timeline dashboards', 'Client and trade partner updates', 'Project content, proposals and web pages'] },
+  { title: 'Industrial manufacturers', tag: 'Automation · dashboards · content',
+    text: 'HVAC, refrigeration and other manufacturers juggle quotes, orders, product data and marketing. I connect the systems, show the numbers and explain the products clearly.',
+    points: ['Quote and order workflows without retyping', 'Sales, stock and operations dashboards', 'Product data kept consistent across systems', 'Technical content checked against your specs'] },
 ];
 
 export const companies = [
@@ -149,7 +149,7 @@ export const skills: [string, string[]][] = [
 ];
 
 export const faqs = [
-  ['Which businesses do you work with?', 'Two main groups: builders and design-build firms that need their systems connected and visible, and industrial manufacturers, especially HVAC and refrigeration, that need accurate technical content and tidy product data.'],
+  ['Which businesses do you work with?', 'Mainly builders and design-build firms, and industrial manufacturers, including HVAC and refrigeration. Both can use me for automation, integrations, dashboards and technical content.'],
   ['Do we have to change our software?', 'Usually not. I start with the tools you already pay for and connect them. I only suggest a change when a tool cannot share its data.'],
   ['What can a dashboard show?', 'Whatever your tools can provide, for example enquiries, project stages, budget against actuals, schedule and overdue items. We agree the list before I build.'],
   ['Is everything done by AI?', 'No. Most automation is plain rules and integrations. AI is used only where it helps, I check its output, and you can ask for none at all.'],

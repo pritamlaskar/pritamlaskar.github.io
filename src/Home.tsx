@@ -214,8 +214,8 @@ export default function Home() {
         </ul>
       </Section>
 
-      <Section id="who" label="Who I work with" title="Two kinds of team, the same careful approach" tone="tint"
-        intro="Whether you build homes or make equipment, the problem is often the same: information in too many places, and details that have to be right.">
+      <Section id="who" label="Who I work with" title="The same services, shaped around your business" tone="tint"
+        intro="Whether you build homes or make equipment, I can automate the repeat work, connect your tools, build your dashboards and create your technical content. Take one or combine them.">
         <ul className="grid grid--2 audiences" data-reveal>
           {d.audiences.map((a) => (
             <li className="card" key={a.title}>
