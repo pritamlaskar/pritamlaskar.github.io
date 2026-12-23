@@ -357,4 +357,4 @@ h3 { font-size: 1.12rem; }
 .audiences__points { display: grid; gap: 8px; margin-top: 18px; padding-top: 16px; border-top: 1px solid var(--line); }
 .audiences__points li { position: relative; padding-left: 20px; font-size: .95rem; }
 .audiences__points li::before { content: ""; position: absolute; left: 0; top: .6em; width: 8px; height: 8px; background: var(--blue); }
-@media (max-width: 800px) { .audiences { grid-template-columns: 1fr; } }
+@media (max-width: 960px) { .audiences { grid-template-columns: 1fr; } }

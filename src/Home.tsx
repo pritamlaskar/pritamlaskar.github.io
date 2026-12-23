@@ -163,9 +163,9 @@ export default function Home() {
       <section className="hero">
         <div className="wrap hero__in">
           <div className="hero__copy">
-            <p className="pill">Builders · HVAC · Refrigeration · Industrial</p>
-            <h1>Automation and dashboards for companies that <em>build and manufacture.</em></h1>
-            <p className="intro">I’m an AI and automation specialist, data engineer and industrial digital strategist. I connect your tools, build the dashboards your team checks each morning, and create accurate technical content for industrial brands. I build and check it myself.</p>
+            <p className="pill">Manufacturing · Construction · Logistics</p>
+            <h1>Automation and dashboards for companies that <em>make, build and move.</em></h1>
+            <p className="intro">I’m an AI and automation specialist, data engineer and industrial digital strategist. I connect your tools, build the dashboards your team checks each morning, and create accurate technical content, for manufacturing, construction and logistics teams. I build and check it myself.</p>
             <p className="partner">Your partner for <b>automation</b>, <b>data</b>, <b>content</b> and <b>AI</b>.</p>
             <div className="actions">
               <a className="btn btn--primary" href="#book">Book a 15 minute call</a>
@@ -215,8 +215,8 @@ export default function Home() {
       </Section>
 
       <Section id="who" label="Who I work with" title="The same services, shaped around your business" tone="tint"
-        intro="Whether you build homes or make equipment, I can automate the repeat work, connect your tools, build your dashboards and create your technical content. Take one or combine them.">
-        <ul className="grid grid--2 audiences" data-reveal>
+        intro="Whether you make equipment, build property or move goods, I can automate the repeat work, connect your tools, build your dashboards and create your technical content. Take one or combine them.">
+        <ul className="grid grid--3 audiences" data-reveal>
           {d.audiences.map((a) => (
             <li className="card" key={a.title}>
               <p className="site__tag">{a.tag}</p>

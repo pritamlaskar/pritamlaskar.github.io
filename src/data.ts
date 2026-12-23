@@ -25,12 +25,15 @@ export const flow = [
 ];
 
 export const audiences = [
-  { title: 'Builders and design-build firms', tag: 'Automation · dashboards · content',
-    text: 'Enquiries, estimates, schedules and budgets often sit in separate tools. I connect them, show where every project stands and help you present the work.',
-    points: ['Lead to project handover without retyping', 'Budget and timeline dashboards', 'Client and trade partner updates', 'Project content, proposals and web pages'] },
-  { title: 'Industrial manufacturers', tag: 'Automation · dashboards · content',
-    text: 'HVAC, refrigeration and other manufacturers juggle quotes, orders, product data and marketing. I connect the systems, show the numbers and explain the products clearly.',
+  { title: 'Manufacturing and industrial', tag: 'HVAC · refrigeration · industry',
+    text: 'Quotes, orders, product data and marketing often live apart. I connect them, show the numbers and explain the products clearly.',
     points: ['Quote and order workflows without retyping', 'Sales, stock and operations dashboards', 'Product data kept consistent across systems', 'Technical content checked against your specs'] },
+  { title: 'Construction and real estate', tag: 'Builders · design-build · property',
+    text: 'Enquiries, estimates, schedules and budgets often sit in separate tools. I connect them and show where every project or property stands.',
+    points: ['Lead to project handover without retyping', 'Budget and timeline dashboards', 'Client, tenant and trade partner updates', 'Project content, proposals and web pages'] },
+  { title: 'Logistics and transportation', tag: 'Freight · fleet · warehousing',
+    text: 'Orders, shipments, documents and customer updates move across many systems. I connect them and show what is on time and what needs attention.',
+    points: ['Order to dispatch workflows', 'Shipment and delivery dashboards', 'Automatic customer status updates', 'Delivery records and documents checked'] },
 ];
 
 export const companies = [
@@ -149,7 +152,7 @@ export const skills: [string, string[]][] = [
 ];
 
 export const faqs = [
-  ['Which businesses do you work with?', 'Mainly builders and design-build firms, and industrial manufacturers, including HVAC and refrigeration. Both can use me for automation, integrations, dashboards and technical content.'],
+  ['Which businesses do you work with?', 'Mainly three groups: manufacturing and industrial firms, including HVAC and refrigeration; construction and real estate; and logistics and transportation. All can use me for automation, integrations, dashboards and technical content.'],
   ['Do we have to change our software?', 'Usually not. I start with the tools you already pay for and connect them. I only suggest a change when a tool cannot share its data.'],
   ['What can a dashboard show?', 'Whatever your tools can provide, for example enquiries, project stages, budget against actuals, schedule and overdue items. We agree the list before I build.'],
   ['Is everything done by AI?', 'No. Most automation is plain rules and integrations. AI is used only where it helps, I check its output, and you can ask for none at all.'],
