@@ -165,7 +165,7 @@ export default function Home() {
           <div className="hero__copy">
             <p className="pill">Builders · HVAC · Refrigeration · Industrial</p>
             <h1>Automation and dashboards for companies that <em>build and manufacture.</em></h1>
-            <p className="intro">I’m an automation specialist, prompt engineer and industrial graphic designer. I connect your tools, build the dashboards your team checks each morning, and create accurate technical content for industrial brands. I build and check it myself.</p>
+            <p className="intro">I’m an AI and automation specialist, data engineer and industrial digital strategist. I connect your tools, build the dashboards your team checks each morning, and create accurate technical content for industrial brands. I build and check it myself.</p>
             <p className="partner">Your partner for <b>automation</b>, <b>data</b>, <b>content</b> and <b>AI</b>.</p>
             <div className="actions">
               <a className="btn btn--primary" href="#book">Book a 15 minute call</a>
@@ -233,31 +233,8 @@ export default function Home() {
         <Solutions />
       </Section>
 
-      <Section id="rsg" label="Industrial content experience" title="Refrigerated Solutions Group: accurate content, every month" tone="tint"
-        intro={d.rsg.intro}>
-        <div className="case" data-reveal>
-          <ol className="case__steps">
-            {d.rsg.steps.map(([title, text], i) => (
-              <li key={title}><span>{i + 1}</span><div><h3>{title}</h3><p>{text}</p></div></li>
-            ))}
-          </ol>
-          <aside className="case__side">
-            <div className="case__brand">
-              <img src="/assets/logos/rsg.jpg" alt="RSG logo" width="56" height="56" />
-              <p className="case__meta"><a href={d.rsg.url} target="_blank" rel="noopener">{d.rsg.name}</a><br />{d.rsg.role} · {d.rsg.when}</p>
-            </div>
-            <a className="btn btn--outline btn--sm case__li" href={d.RSG_LINKEDIN} target="_blank" rel="noopener">RSG on LinkedIn ↗</a>
-            <h4>Topics covered</h4>
-            <Tags items={d.rsg.topics} />
-            <h4>Tools</h4>
-            <Tags items={d.rsg.tools} />
-          </aside>
-        </div>
-        <Gallery />
-      </Section>
-
       <Section id="more" label="Web and product systems" title="Design, integrations and automation behind the screen"
-        intro="Beyond content, I design websites and apps together with the systems that run them: CMS, forms, data flows and automated workflows. More projects are on my Behance profile.">
+        intro="I design websites and apps together with the systems that run them: CMS, forms, data flows and automated workflows. More projects are on my Behance profile.">
         <ul className="grid grid--3 sites" data-reveal>
           {d.sites.map((s) => (
             <li className="card site" key={s.file}>
@@ -284,29 +261,8 @@ export default function Home() {
         </div>
       </Section>
 
-      <Section id="approach" label="How I work" title="A partner for automation, accuracy, content and AI" tone="dark"
-        intro="I do not sell follower counts or promise leads. I take care of what I can control: systems that run reliably, numbers you can trust and content that is accurate and on time. I work like a member of your team, not a black box.">
-        <ul className="grid grid--4 pillars" data-reveal>
-          {d.approach.map(([title, text]) => (
-            <li key={title}><h3>{title}</h3><p>{text}</p></li>
-          ))}
-        </ul>
-      </Section>
-
-      <Section id="process" label="Process" title="Simple from the first call to handover" center>
-        <ol className="grid grid--4 steps" data-reveal>
-          {d.steps.map(([title, text], i) => (
-            <li key={title}>
-              <span>{i + 1}</span>
-              <h3>{title}</h3>
-              <p>{text}</p>
-            </li>
-          ))}
-        </ol>
-      </Section>
-
-      <Section id="experience" label="Experience" title="Automation, data and content, all built on accuracy" tone="tint"
-        intro="Data and automation work today, alongside industrial content for a refrigeration manufacturer. Before that, years in data and operations, from a YC backed startup to one of Ireland’s biggest retailers.">
+      <Section id="experience" label="Experience" title="Data, automation and operations" tone="tint"
+        intro="Data engineering and automation today. Before that, years in data and operations, from a YC backed startup to one of Ireland’s biggest retailers.">
         <ol className="jobs">
           {d.jobs.map((job) => {
             const org = d.companies[job.org];
@@ -329,6 +285,50 @@ export default function Home() {
         <a className="btn btn--outline" href={d.LINKEDIN} target="_blank" rel="noopener">Full profile on LinkedIn</a>
       </Section>
 
+      <Section id="rsg" label="Client work" title="Industrial content design, built on technical accuracy"
+        intro={d.rsg.intro}>
+        <div className="case" data-reveal>
+          <ol className="case__steps">
+            {d.rsg.steps.map(([title, text], i) => (
+              <li key={title}><span>{i + 1}</span><div><h3>{title}</h3><p>{text}</p></div></li>
+            ))}
+          </ol>
+          <aside className="case__side">
+            <div className="case__brand">
+              <img src="/assets/logos/rsg.jpg" alt="RSG logo" width="56" height="56" />
+              <p className="case__meta"><a href={d.rsg.url} target="_blank" rel="noopener">{d.rsg.name}</a><br />{d.rsg.role}<br />{d.rsg.when} · {d.rsg.where}</p>
+            </div>
+            <a className="btn btn--outline btn--sm case__li" href={d.RSG_LINKEDIN} target="_blank" rel="noopener">RSG on LinkedIn ↗</a>
+            <h4>Topics covered</h4>
+            <Tags items={d.rsg.topics} />
+            <h4>Tools</h4>
+            <Tags items={d.rsg.tools} />
+          </aside>
+        </div>
+        <Gallery />
+      </Section>
+
+      <Section id="approach" label="How I work" title="A partner for automation, accuracy, content and AI" tone="dark"
+        intro="I do not sell follower counts or promise leads. I take care of what I can control: systems that run reliably, numbers you can trust and content that is accurate and on time. I work like a member of your team, not a black box.">
+        <ul className="grid grid--4 pillars" data-reveal>
+          {d.approach.map(([title, text]) => (
+            <li key={title}><h3>{title}</h3><p>{text}</p></li>
+          ))}
+        </ul>
+      </Section>
+
+      <Section id="process" label="Process" title="Simple from the first call to handover" center>
+        <ol className="grid grid--4 steps" data-reveal>
+          {d.steps.map(([title, text], i) => (
+            <li key={title}>
+              <span>{i + 1}</span>
+              <h3>{title}</h3>
+              <p>{text}</p>
+            </li>
+          ))}
+        </ol>
+      </Section>
+
       <Section id="skills" label="Skills" title="The toolkit behind the work">
         <div className="grid grid--3">
           {d.skills.map(([name, items]) => (
@@ -347,7 +347,7 @@ export default function Home() {
             <figcaption>Bangkok · Remote</figcaption>
           </figure>
           <div>
-            <p>I’m Pritam, an independent automation specialist and industrial graphic designer, working directly with teams in the US, UK and Europe.</p>
+            <p>I’m Pritam, an independent AI and automation specialist, data engineer and industrial digital strategist, working directly with teams in the US, UK and Europe.</p>
             <p>My background is data, automation and content, across Tesco Ireland, the United Nations, a YC backed startup and Crimson Education. That work taught me to map a process before automating it, and to check the data before anyone relies on it.</p>
             <p>Today I build workflows, integrations and dashboards, and I design technical content for industrial brands, most recently Refrigerated Solutions Group, a commercial refrigeration manufacturer. AI helps with routine work. The decisions and the checking stay with people.</p>
             <h3>Easy to work with</h3>

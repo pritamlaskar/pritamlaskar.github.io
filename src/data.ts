@@ -10,10 +10,10 @@ export const facts = [
 ];
 
 export const roles = [
-  ['Automation and integrations', 'Connecting your forms, CRM, project, accounting and file tools, so information is entered once and moves on its own.'],
-  ['Data dashboards', 'One clear view of enquiries, projects, budgets and timelines, built on data that is checked before anyone relies on it.'],
-  ['Prompt engineering and AI', 'Documented prompts and rules for routine drafting and sorting, with a person deciding wherever it matters.'],
-  ['Industrial content and design', 'Technical graphics, spec cards and diagrams that make a product or process easy to understand.'],
+  ['AI and automation', 'Connecting your tools and automating repeat work, with prompt engineering and AI only where they help and a person checking.'],
+  ['Data engineering', 'Pipelines, quality checks and dashboards, so the numbers your team relies on are complete and correct.'],
+  ['Industrial digital strategy', 'A plain plan for what to build, what to publish and where, shaped around B2B buyers and your own products.'],
+  ['Industrial content design', 'Technical graphics, spec cards and diagrams that make a product or process easy to understand.'],
 ];
 
 export const flow = [
@@ -65,12 +65,12 @@ export const rsg = {
   role: 'Digital Content & Strategy',
   where: 'Remote · Hudson, United States',
   when: 'Aug 2026 to Present',
-  intro: 'RSG is a commercial refrigeration manufacturer with several walk-in and refrigeration product lines. I run a repeatable monthly content process for them: every topic researched, every graphic designed on brand and checked with their team before it goes out.',
+  intro: 'RSG (Refrigerated Solutions Group) is a commercial refrigeration manufacturer with several walk-in and refrigeration product lines. I handle their industrial content each month, combining B2B digital strategy, prompt engineering and content design, with technical accuracy checked before anything goes out.',
   steps: [
-    ['Research first', 'A sourced research brief for every topic before any design starts.'],
-    ['One brand system', 'Style, layout and terminology kept in one place, so every graphic stays on brand.'],
-    ['Designed by hand, with tools where useful', 'Carousels, before and after images, spec cards and diagrams, finished and ready for each platform.'],
-    ['Checked by me, then shipped', 'I read each graphic against the brief and RSG’s own materials, and review it with their team before it is published. A new set every month.'],
+    ['B2B digital strategy', 'Topics chosen around what engineers, contractors and distributors need to know, each with a sourced research brief.'],
+    ['Prompt engineering', 'A documented prompt and brand system that keeps drafts consistent in style, layout and terminology.'],
+    ['Industrial content design', 'Carousels, before and after images, spec cards and diagrams, finished by me and ready for each platform.'],
+    ['Technical accuracy', 'I read each graphic against the brief and RSG’s own materials, and review it with their team before it is published.'],
   ],
   topics: ['Refrigerant transition', 'Controlled environment rooms', 'Retrofit kits', 'Remote monitoring'],
   tools: ['Prompt Engineering', 'Canva', 'Google Nano Banana', 'OpenAI Image 2.0', 'Adobe', 'Claude Code'],
@@ -122,9 +122,6 @@ export const steps = [
 ];
 
 export const jobs = [
-  { role: 'Digital Content & Strategy', org: 0, when: 'Aug 2026 to Present', where: 'Remote · Hudson, United States',
-    text: 'Run a repeatable monthly content process for a commercial refrigeration manufacturer: sourced research for each topic, a brand system that keeps every graphic consistent, and a monthly set of carousels, before and after images, spec cards and diagrams, designed and checked with their team.',
-    tools: ['Prompt Engineering', 'Canva', 'Google Nano Banana', 'OpenAI Image 2.0', 'Adobe', 'Claude Code'] },
   { role: 'Data & Automation Engineer', org: 1, when: 'Jul 2026 to Present', where: 'Remote · Shanghai, China',
     text: 'Build and maintain automated data workflows that collect, check and report on information for the team. Run quality checks on operational data to catch and fix inconsistencies, and work with product teams to turn requirements into repeatable processes and dashboards.',
     tools: ['n8n', 'SQL', 'Python', 'Claude Code', 'Contentful', 'Algolia', 'Snowflake', 'Replit', 'Salesforce', 'React', 'TypeScript', 'JavaScript', 'CSS'] },
