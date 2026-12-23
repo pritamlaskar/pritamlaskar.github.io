@@ -4,33 +4,34 @@ export const BEHANCE_APP = 'https://www.behance.net/gallery/257583617/Vegan-Meal
 export const RSG_LINKEDIN = 'https://www.linkedin.com/company/refsg/home/';
 
 export const facts = [
-  ['HVAC & refrigeration', 'my focus'],
+  ['Automation & data', 'integrations and dashboards'],
   ['60+ graphics', 'for RSG, September to November 2026'],
   ['US · UK · EU', 'timezone overlap'],
 ];
 
 export const roles = [
-  ['Industrial graphic designer', 'Carousels, spec cards, diagrams and before and after graphics, designed by hand to make a technical product easy to read.'],
-  ['Prompt engineer', 'A documented prompt system for the drafting stage, so routine work stays consistent. I always review and finish the result myself.'],
-  ['Automation specialist', 'Content calendars, approvals, asset libraries and reporting that run without anyone chasing.'],
-  ['AI & digital strategy', 'A plain plan for what to publish, where tools can help, and where a person must decide.'],
+  ['Automation and integrations', 'Connecting your forms, CRM, project, accounting and file tools, so information is entered once and moves on its own.'],
+  ['Data dashboards', 'One clear view of enquiries, projects, budgets and timelines, built on data that is checked before anyone relies on it.'],
+  ['Prompt engineering and AI', 'Documented prompts and rules for routine drafting and sorting, with a person deciding wherever it matters.'],
+  ['Industrial content and design', 'Technical graphics, spec cards and diagrams that make a product or process easy to understand.'],
 ];
 
-export const checks = [
-  ['Model names and numbers', 'Match the spec sheet'],
-  ['Units and ratings', 'Consistent, converted correctly'],
-  ['Terminology', 'Your approved terms only'],
-  ['Brand and layout', 'Colours, type, logo clearance'],
-  ['Technical sign off', 'Approved by your team'],
+export const flow = [
+  ['New enquiry', 'Website form creates a CRM record'],
+  ['Project set up', 'Folders, tasks and owner assigned'],
+  ['Budget and schedule', 'Synced from your project tools'],
+  ['Data check', 'Gaps and mismatches flagged'],
+  ['Live dashboard', 'One view for your team'],
 ];
 
-export const risks = [
-  ['Buyers read the numbers', 'Engineers, contractors and distributors check ratings, units and model names. One wrong figure costs the trust of the whole brand.'],
-  ['Tools are fast, I stay accountable', 'Software can mix units or mislabel parts and still look polished. I read every graphic against your documents before it goes out.'],
-  ['Your engineers stay in control', 'Engineers are busy. I ask short, specific questions and hand back a clear checklist to approve, not a pile of rework.'],
+export const audiences = [
+  { title: 'Builders and design-build firms', tag: 'Integrations · dashboards',
+    text: 'Enquiries, estimates, schedules and budgets often sit in separate tools. I connect them and show where every project stands.',
+    points: ['Lead to project handover without retyping', 'Budget and timeline dashboards', 'Client and trade partner updates', 'Clean, consistent records'] },
+  { title: 'Industrial manufacturers', tag: 'Content · product data',
+    text: 'HVAC, refrigeration and other technical brands need content that engineers trust, and a process that keeps it coming.',
+    points: ['Technical graphics checked against your specs', 'Content calendar and approvals', 'Asset libraries for distributors', 'Product data kept consistent'] },
 ];
-
-/** Illustrative spec card for the accuracy demo. Not a real product. */
 
 export const companies = [
   { name: 'RSG', url: 'https://refsg.com/', logo: '/assets/logos/rsg.jpg', tag: 'Refrigeration manufacturer' },
@@ -41,21 +42,21 @@ export const companies = [
 ];
 
 export const services = [
-  { problem: 'We need accurate posts, every month', title: 'Technical graphics people read at a glance',
-    text: 'Carousels, spec cards, before and after images, diagrams and product explainers, designed for LinkedIn, Instagram and Facebook in your brand.',
+  { problem: 'Our tools do not talk to each other', title: 'Integrations between the systems you already use',
+    text: 'I map how information moves through your business, then connect the tools with APIs, webhooks and workflow platforms, with error alerts and written notes.',
+    tools: 'n8n · Make · Zapier · REST APIs · Python', ins: ['Web forms', 'CRM', 'Project and accounting tools'], outs: ['Synced records', 'Fewer manual steps', 'Failure alerts'] },
+  { problem: 'We cannot see where projects stand', title: 'A dashboard your team can rely on',
+    text: 'Budget, schedule, pipeline and workload in one place, with the data checked at the source so the numbers can be trusted.',
+    tools: 'SQL · Python · Power BI · web dashboards', ins: ['Project data', 'Budgets', 'Schedules'], outs: ['Live overview', 'Exceptions flagged', 'Scheduled reports'] },
+  { problem: 'We retype the same data every week', title: 'Workflows that run without chasing',
+    text: 'Reminders, approvals, handovers, documents and reports run automatically, with a person approving the steps that need judgement.',
+    tools: 'n8n · Airtable · Python · process mapping', ins: ['Current process', 'Spreadsheets', 'Email steps'], outs: ['Process map', 'Automated workflow', 'Team SOPs'] },
+  { problem: 'We need accurate technical content', title: 'Technical graphics people read at a glance',
+    text: 'Carousels, spec cards, diagrams and product explainers in your brand, researched per topic and checked against your documents.',
     tools: 'Adobe · Canva · Figma', ins: ['Spec sheets', 'Manuals and CAD', 'Product photos'], outs: ['Carousels', 'Spec cards', 'Diagrams'] },
-  { problem: 'Our content looks different every time', title: 'A brand system you can reuse',
-    text: 'One documented system for style, layout, terminology and rules. Where AI is used, it only drafts inside that system, and a designer finishes and checks the result.',
-    tools: 'Claude · OpenAI Image · Google Nano Banana', ins: ['Brand guide', 'Approved terms', 'Past posts'], outs: ['Locked style', 'Reusable prompts', 'Consistent output'] },
-  { problem: 'We cannot risk a wrong spec on social', title: 'Every graphic checked against your sources',
-    text: 'A research brief per topic, a pre publish checklist for units, ratings, model names and claims, and a clear sign off from your engineer or product team.',
-    tools: 'Research briefs · checklists · sign off log', ins: ['Research brief', 'Draft graphic', 'Your documents'], outs: ['Checklist passed', 'Sign off recorded', 'Nothing guessed'] },
-  { problem: 'Content planning is manual and slow', title: 'A content process that runs itself',
-    text: 'Calendars, approvals, reminders, a shared asset library for distributors and dealers, and reporting, connected to the tools you already use.',
-    tools: 'n8n · Make · Zapier · Python', ins: ['Topic list', 'Approvals', 'Asset folders'], outs: ['Monthly calendar', 'Reminders sent', 'Library kept tidy'] },
-  { problem: 'We are unsure where AI belongs, if at all', title: 'A clear plan for content and your digital presence',
-    text: 'What to publish and why, where tools genuinely help, where a person must decide, and how to keep the message consistent across LinkedIn, your website and sales material.',
-    tools: 'Strategy · process mapping · documentation', ins: ['Audience', 'Product lines', 'Current channels'], outs: ['Content pillars', 'Rules for AI use', 'A written roadmap'] },
+  { problem: 'We are unsure where AI belongs, if at all', title: 'A plain plan for automation and AI',
+    text: 'What is worth automating, where AI genuinely helps, where a person must decide, and what to leave alone.',
+    tools: 'Strategy · process mapping · documentation', ins: ['Team tasks', 'Current tools', 'Pain points'], outs: ['Priority list', 'Rules for AI use', 'A written roadmap'] },
 ];
 
 export const rsg = {
@@ -107,17 +108,17 @@ export const sites = [
 export const appScreens = [['home', 'Home'], ['weekly-plan', 'Weekly plan'], ['onboarding', 'Onboarding'], ['shopping-list', 'Shopping list']];
 
 export const approach = [
-  ['Content', 'What you publish is clear, consistent and on brand, every time.'],
-  ['Accuracy', 'Numbers, units and claims are checked against your sources before anything ships.'],
-  ['Digital strategy', 'A written plan for what to say, where, and why, built on your products.'],
-  ['AI', 'A tool for routine work, never the decision maker. I design and check every graphic, and your team signs off.'],
+  ['Automation', 'Built around how your team already works, with alerts when something fails.'],
+  ['Accuracy', 'Data, numbers and claims are checked against their source before anyone relies on them.'],
+  ['Content', 'Clear, consistent and on brand, designed for people who know the product.'],
+  ['AI', 'A tool for routine work, never the decision maker. I check the output, and your team signs off.'],
 ];
 
 export const steps = [
-  ['A free call', 'You tell me what you publish today, who reads it and what must never be wrong. I listen first, then tell you honestly what I can take on.'],
-  ['Sources and style', 'I gather your spec sheets, brand guide, approved terminology and past posts, and we agree the review checklist.'],
-  ['Build the system', 'Templates, a brand and prompt system and an approval flow, tested on a small first batch that you review.'],
-  ['A monthly run', 'A checked set of graphics each month, a record of sources, and notes for your team so it keeps working.'],
+  ['A free call', 'You tell me what your team repeats, where information gets lost and what must never be wrong. I listen first.'],
+  ['Map it', 'I map your tools, data and steps, and we agree what is worth building and in what order.'],
+  ['Build and test', 'A small first piece, such as one integration or one dashboard view, tested with your real process.'],
+  ['Hand over and support', 'Written notes and a walkthrough, then changes as your process moves.'],
 ];
 
 export const jobs = [
@@ -139,25 +140,24 @@ export const jobs = [
 ];
 
 export const skills: [string, string[]][] = [
-  ['Industrial graphic design', ['Adobe Creative Cloud', 'Canva', 'Figma', 'Carousels', 'Spec cards', 'Diagrams and infographics', 'Before and after images', 'Brand systems']],
-  ['Prompt engineering', ['Master prompt systems', 'Claude', 'OpenAI Image 2.0', 'Google Nano Banana', 'Gemini', 'Claude Code']],
   ['Automation', ['n8n', 'Make', 'Zapier', 'Python', 'REST APIs', 'Webhooks', 'Airtable', 'Git/GitHub']],
-  ['AI & digital strategy', ['Content strategy', 'LinkedIn content', 'AI usage rules', 'Process mapping', 'Documentation']],
-  ['Web design and front end', ['Website design', 'UI/UX design', 'Figma', 'HTML', 'CSS', 'JavaScript', 'TypeScript', 'React', 'Vite']],
   ['Backend', ['Python', 'SQL', 'Supabase', 'Snowflake', 'REST APIs', 'GitHub Actions']],
-  ['CMS and e-commerce', ['Contentful', 'WordPress', 'Shopify', 'Salesforce']],
   ['Data and reporting', ['SQL', 'Snowflake', 'Power BI', 'Tableau', 'Databricks', 'Algolia']],
+  ['Web design and front end', ['Website design', 'UI/UX design', 'Figma', 'HTML', 'CSS', 'JavaScript', 'TypeScript', 'React', 'Vite']],
+  ['CMS and e-commerce', ['Contentful', 'WordPress', 'Shopify', 'Salesforce']],
+  ['Prompt engineering', ['Master prompt systems', 'Claude', 'OpenAI Image 2.0', 'Google Nano Banana', 'Gemini', 'Claude Code']],
+  ['Industrial graphic design', ['Adobe Creative Cloud', 'Canva', 'Figma', 'Carousels', 'Spec cards', 'Diagrams and infographics', 'Before and after images', 'Brand systems']],
+  ['AI & digital strategy', ['Content strategy', 'LinkedIn content', 'AI usage rules', 'Process mapping', 'Documentation']],
   ['Motion and video', ['Remotion', 'Kling', 'Runway', 'ElevenLabs']],
 ];
 
 export const faqs = [
-  ['Do you need to understand our products first?', 'I learn from your documents: spec sheets, manuals, brand guide and past posts. I do not pretend to be your engineer, so a person on your side signs off technical claims. My job is to make that review short and clear.'],
-  ['Is everything made by AI?', 'No. I design the graphics myself in tools like Adobe and Canva. AI is used only for routine drafting and speed, never for technical claims, and you can ask for none at all. Every graphic is read against your sources, and your team approves anything technical before it is published.'],
-  ['Will this replace our designers or engineers?', 'No. It is meant to take repetitive work off their desks and keep their time for judgement. Your engineers still decide what is correct.'],
-  ['Which industries do you work in?', 'HVAC, commercial and industrial refrigeration, and related industrial firms: manufacturers, distributors and service businesses.'],
-  ['Which platforms do you design for?', 'LinkedIn, Instagram and Facebook, plus presentations and sales material, built in each platform’s formats.'],
-  ['Are you an agency?', 'No. I am an independent specialist, so you work directly with the person who designs and builds your system. I do not sell follower counts or guaranteed leads. I focus on accurate, consistent, on brand content and a process that keeps it that way.'],
-  ['What happens after it is built?', 'You get written instructions, the prompt system and templates, and a walkthrough for your team, so it does not depend on me being around.'],
-  ['Is our product information safe?', 'I use only the access you give me, keep backups and follow clear data handling rules. I am happy to sign an NDA before you share unreleased product details.'],
-  ['How long does it take?', 'After the first call I send the scope and timeline in writing. A first batch is quick to review, so you can judge the quality before committing to a monthly run.'],
+  ['Which businesses do you work with?', 'Two main groups: builders and design-build firms that need their systems connected and visible, and industrial manufacturers, especially HVAC and refrigeration, that need accurate technical content and tidy product data.'],
+  ['Do we have to change our software?', 'Usually not. I start with the tools you already pay for and connect them. I only suggest a change when a tool cannot share its data.'],
+  ['What can a dashboard show?', 'Whatever your tools can provide, for example enquiries, project stages, budget against actuals, schedule and overdue items. We agree the list before I build.'],
+  ['Is everything done by AI?', 'No. Most automation is plain rules and integrations. AI is used only where it helps, I check its output, and you can ask for none at all.'],
+  ['Are you an agency?', 'No. I am an independent specialist, so you work directly with the person who designs and builds your system.'],
+  ['What happens after it is built?', 'You get written instructions, the workflows themselves and a walkthrough, so it does not depend on me being around.'],
+  ['Is our information safe?', 'I use only the access you give me and follow clear data handling rules. I am happy to sign an NDA before you share anything.'],
+  ['How long does it take?', 'After the first call I send the scope and timeline in writing. We start small, so you can judge the quality early.'],
 ];

@@ -351,3 +351,10 @@ h3 { font-size: 1.12rem; }
 .app__screens { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; }
 .app__screens img { width: 100%; border-radius: 14px; border: 1px solid var(--line); box-shadow: var(--shadow); }
 @media (max-width: 800px) { .app { grid-template-columns: 1fr; } .app__screens { grid-template-columns: repeat(2, 1fr); } }
+
+/* who I work with */
+.audiences .card h3 { margin-top: 6px; font-size: 1.3rem; }
+.audiences__points { display: grid; gap: 8px; margin-top: 18px; padding-top: 16px; border-top: 1px solid var(--line); }
+.audiences__points li { position: relative; padding-left: 20px; font-size: .95rem; }
+.audiences__points li::before { content: ""; position: absolute; left: 0; top: .6em; width: 8px; height: 8px; background: var(--blue); }
+@media (max-width: 800px) { .audiences { grid-template-columns: 1fr; } }

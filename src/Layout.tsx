@@ -41,11 +41,11 @@ export default function Layout({ base = '', children }: { base?: string; childre
 
       <footer className="footer">
         <div className="wrap footer__top">
-          <p>Accurate technical content for industrial brands.</p>
+          <p>Automation, dashboards and technical content for companies that build.</p>
           <a className="btn btn--light" href={base + '#book'}>Book a free call</a>
         </div>
         <div className="wrap footer__in">
-          <span>© {new Date().getFullYear()} Pritam Laskar · Industrial graphic design, prompt engineering, automation and AI strategy</span>
+          <span>© {new Date().getFullYear()} Pritam Laskar · Automation, integrations, dashboards and industrial content</span>
           <span className="footer__links">
             <a href={LINKEDIN} target="_blank" rel="noopener">LinkedIn</a>
             <a href="/privacy-policy.html">Privacy Policy</a>

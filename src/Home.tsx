@@ -28,23 +28,23 @@ function Section({ id, label, title, intro, tone, center, children }: {
   );
 }
 
-/** Hero card: the checklist every graphic passes before it ships. */
-function PrePublishCheck() {
+/** Hero card: an example of a connected workflow. */
+function WorkflowCard() {
   return (
-    <div className="check" aria-label="Pre-publish checklist">
+    <div className="check" aria-label="Example connected workflow">
       <div className="check__bar">
-        <span>Pre-publish check</span>
-        <span className="check__live">Every post</span>
+        <span>Enquiry to dashboard</span>
+        <span className="check__live">Automated</span>
       </div>
       <ol>
-        {d.checks.map(([title, detail], i) => (
+        {d.flow.map(([title, detail], i) => (
           <li key={title} style={{ animationDelay: `${i * 0.9}s` }}>
             <span className="check__dot" style={{ animationDelay: `${i * 0.9}s` }}>✓</span>
             <div><strong>{title}</strong><small>{detail}</small></div>
           </li>
         ))}
       </ol>
-      <p className="check__foot">Illustrative checklist. Each client’s list is built around their products.</p>
+      <p className="check__foot">Illustrative workflow. Yours is built around the tools you use.</p>
     </div>
   );
 }
@@ -163,17 +163,17 @@ export default function Home() {
       <section className="hero">
         <div className="wrap hero__in">
           <div className="hero__copy">
-            <p className="pill">HVAC · Refrigeration · Industrial</p>
-            <h1>Technical social content for industrial brands, <em>designed to be accurate.</em></h1>
-            <p className="intro">I’m an industrial graphic designer, prompt engineer and automation specialist. I design accurate social media graphics for HVAC, refrigeration and industrial manufacturers. Every graphic is designed, read and checked by me against your specs. Tools and AI only speed up the routine parts.</p>
-            <p className="partner">Your partner for <b>content</b>, <b>accuracy</b>, <b>digital strategy</b> and <b>AI</b>.</p>
+            <p className="pill">Builders · HVAC · Refrigeration · Industrial</p>
+            <h1>Automation and dashboards for companies that <em>build and manufacture.</em></h1>
+            <p className="intro">I’m an automation specialist, prompt engineer and industrial graphic designer. I connect your tools, build the dashboards your team checks each morning, and create accurate technical content for industrial brands. I build and check it myself.</p>
+            <p className="partner">Your partner for <b>automation</b>, <b>data</b>, <b>content</b> and <b>AI</b>.</p>
             <div className="actions">
               <a className="btn btn--primary" href="#book">Book a 15 minute call</a>
               <a className="btn btn--outline" href="#rsg">See the client work</a>
             </div>
             <p className="note">Free call · No pitch · NDA on request</p>
           </div>
-          <PrePublishCheck />
+          <WorkflowCard />
         </div>
         <dl className="wrap facts">
           {d.facts.map(([value, label]) => (
@@ -201,8 +201,8 @@ export default function Home() {
         </div>
       </section>
 
-      <Section id="roles" label="What I do" title="Four disciplines, one careful pair of hands"
-        intro="Industrial marketing needs design that reads clearly, tools that stay in line, processes that run on time, and a plan behind it all. I cover each myself, so nothing gets lost between specialists.">
+      <Section id="roles" label="What I do" title="Systems first, with content that explains them"
+        intro="Connected tools, visible numbers and clear technical content. I cover each myself, so nothing gets lost between specialists.">
         <ul className="grid grid--4 roles" data-reveal>
           {d.roles.map(([title, text], i) => (
             <li className="card" key={title}>
@@ -214,11 +214,16 @@ export default function Home() {
         </ul>
       </Section>
 
-      <Section id="accuracy" label="Why accuracy" title="One wrong number costs more than a missed post" tone="tint"
-        intro="Your readers are engineers, contractors and distributors. They notice a wrong unit or model name straight away. That is why I, not software, stay in charge of every technical detail, and your engineers have the final say.">
-        <ul className="grid grid--3 risks" data-reveal>
-          {d.risks.map(([title, text]) => (
-            <li className="card" key={title}><h3>{title}</h3><p>{text}</p></li>
+      <Section id="who" label="Who I work with" title="Two kinds of team, the same careful approach" tone="tint"
+        intro="Whether you build homes or make equipment, the problem is often the same: information in too many places, and details that have to be right.">
+        <ul className="grid grid--2 audiences" data-reveal>
+          {d.audiences.map((a) => (
+            <li className="card" key={a.title}>
+              <p className="site__tag">{a.tag}</p>
+              <h3>{a.title}</h3>
+              <p>{a.text}</p>
+              <ul className="audiences__points">{a.points.map((x) => <li key={x}>{x}</li>)}</ul>
+            </li>
           ))}
         </ul>
       </Section>
@@ -228,7 +233,7 @@ export default function Home() {
         <Solutions />
       </Section>
 
-      <Section id="rsg" label="Industrial Content Design Experience" title="Refrigerated Solutions Group: accurate content, every month" tone="tint"
+      <Section id="rsg" label="Industrial content experience" title="Refrigerated Solutions Group: accurate content, every month" tone="tint"
         intro={d.rsg.intro}>
         <div className="case" data-reveal>
           <ol className="case__steps">
@@ -279,8 +284,8 @@ export default function Home() {
         </div>
       </Section>
 
-      <Section id="approach" label="How I work" title="A partner for content, accuracy, digital strategy and AI" tone="dark"
-        intro="I do not sell follower counts or promise leads. I take care of what I can control: content that is accurate, consistent and on brand, published on time, with a plan behind it. I work like a member of your team, not a black box.">
+      <Section id="approach" label="How I work" title="A partner for automation, accuracy, content and AI" tone="dark"
+        intro="I do not sell follower counts or promise leads. I take care of what I can control: systems that run reliably, numbers you can trust and content that is accurate and on time. I work like a member of your team, not a black box.">
         <ul className="grid grid--4 pillars" data-reveal>
           {d.approach.map(([title, text]) => (
             <li key={title}><h3>{title}</h3><p>{text}</p></li>
@@ -288,7 +293,7 @@ export default function Home() {
         </ul>
       </Section>
 
-      <Section id="process" label="Process" title="Simple from the first call to the monthly run" center>
+      <Section id="process" label="Process" title="Simple from the first call to handover" center>
         <ol className="grid grid--4 steps" data-reveal>
           {d.steps.map(([title, text], i) => (
             <li key={title}>
@@ -300,8 +305,8 @@ export default function Home() {
         </ol>
       </Section>
 
-      <Section id="experience" label="Experience" title="Content, data and operations, all built on accuracy" tone="tint"
-        intro="Most recently industrial content for a refrigeration manufacturer. Before that, years in data, automation and operations, from a YC backed startup to one of Ireland’s biggest retailers.">
+      <Section id="experience" label="Experience" title="Automation, data and content, all built on accuracy" tone="tint"
+        intro="Data and automation work today, alongside industrial content for a refrigeration manufacturer. Before that, years in data and operations, from a YC backed startup to one of Ireland’s biggest retailers.">
         <ol className="jobs">
           {d.jobs.map((job) => {
             const org = d.companies[job.org];
@@ -342,17 +347,16 @@ export default function Home() {
             <figcaption>Bangkok · Remote</figcaption>
           </figure>
           <div>
-            <p>I’m Pritam, an independent industrial graphic designer and automation specialist, working directly with teams in the US, UK and Europe.</p>
-            <p>Industrial marketing has a different standard. The people reading your posts are engineers, contractors and distributors, and they notice when a number, a unit or a part name is off. I design for that reader.</p>
-            <p>My background is content, data and digital strategy, across Tesco Ireland, the United Nations, a YC backed startup and Crimson Education. That work taught me to treat accuracy as a process, and to ask people who know the product before anything is published. AI arrived later. I use it where it saves time, and I know where it must not be trusted.</p>
-            <p>Today I design the graphics myself, use prompt engineering and automation for the repetitive work, and keep a human review step so nothing technical goes out unchecked. Most recently that meant a monthly content process for Refrigerated Solutions Group, a commercial refrigeration manufacturer, built on regular conversations with their team.</p>
+            <p>I’m Pritam, an independent automation specialist and industrial graphic designer, working directly with teams in the US, UK and Europe.</p>
+            <p>My background is data, automation and content, across Tesco Ireland, the United Nations, a YC backed startup and Crimson Education. That work taught me to map a process before automating it, and to check the data before anyone relies on it.</p>
+            <p>Today I build workflows, integrations and dashboards, and I design technical content for industrial brands, most recently Refrigerated Solutions Group, a commercial refrigeration manufacturer. AI helps with routine work. The decisions and the checking stay with people.</p>
             <h3>Easy to work with</h3>
             <p>Based in Bangkok and working across US, UK and European time zones. Pay in USD, EUR or GBP via PayPal, Wise or local bank transfer. Details are shared securely on your invoice.</p>
           </div>
         </div>
       </Section>
 
-      <Section id="faq" label="Questions" title="Things industrial teams usually ask" center>
+      <Section id="faq" label="Questions" title="Things teams usually ask" center>
         <div className="faq">
           {d.faqs.map(([q, a]) => (
             <details key={q}>
@@ -363,8 +367,8 @@ export default function Home() {
         </div>
       </Section>
 
-      <Section id="book" label="Let’s talk" title="Have a product line to explain? Let’s talk." tone="brand" center
-        intro="Book a free 15 minute call. Tell me what you publish today and what must never be wrong, and I’ll tell you honestly where I can help.">
+      <Section id="book" label="Let’s talk" title="Too many tools, or details to get right? Let’s talk." tone="brand" center
+        intro="Book a free 15 minute call. Tell me what your team repeats and what must never be wrong, and I’ll tell you honestly where I can help.">
         <div className="calendar" data-reveal>
           <div ref={calendar} className="calendar__widget" />
         </div>
