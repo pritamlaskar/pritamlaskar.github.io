@@ -5,7 +5,7 @@ export default defineConfig({
   plugins: [react()],
   build: {
     rollupOptions: process.argv.includes('--ssr') ? {} : {
-      input: { home: 'index.html', privacy: 'privacy-policy.html', contact: 'contact.html' },
+      input: { home: 'index.html', privacy: 'privacy-policy.html', contact: 'contact.html', terms: 'terms.html' },
     },
   },
 });

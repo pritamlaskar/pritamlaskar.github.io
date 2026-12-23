@@ -32,6 +32,7 @@ export default function Layout({ base = '', children }: { base?: string; childre
               <a key={href} href={base + href} onClick={close}>{label}</a>
             ))}
             <a href="/privacy-policy.html" onClick={close}>Privacy</a>
+            <a href="/terms.html" onClick={close}>Terms</a>
             <a href="/contact.html" onClick={close}>Contact</a>
             <a className="btn btn--primary btn--sm" href={base + '#book'} onClick={close}>Book a free call</a>
           </nav>
@@ -51,6 +52,7 @@ export default function Layout({ base = '', children }: { base?: string; childre
             <a href={LINKEDIN} target="_blank" rel="noopener">LinkedIn</a>
             <a href="/contact.html">Contact</a>
             <a href="/privacy-policy.html">Privacy Policy</a>
+            <a href="/terms.html">Terms</a>
             <a href="#top">Back to top</a>
           </span>
         </div>
