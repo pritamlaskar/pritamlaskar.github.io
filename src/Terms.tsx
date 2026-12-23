@@ -13,7 +13,7 @@ const terms: [string, string][] = [
   ['Warranties and liability', 'I carry out work with reasonable skill and care, but cannot promise uninterrupted systems or particular business results. To the extent the law allows, I am not liable for indirect or consequential loss, and my total liability for a project is limited to the fees you paid for it.'],
   ['Cancellation', 'Either side may end a project by written notice. You pay for work completed and costs committed up to that date, and receive the paid-for work.'],
   ['Using this website', 'The content of this website is for general information and may change. Please do not copy it or the client work shown here without permission. Links to other sites are outside my control.'],
-  ['Governing law and disputes', 'I am based in both Thailand and India, so these terms are governed by the laws of either Thailand or India. Your proposal or contract states which applies; if it does not, the laws of Thailand apply. We will first try to resolve any dispute by discussion.'],
+  ['Governing law and disputes', 'I am based in both Thailand and India, so these terms are governed by the laws of either Thailand or India. Your proposal or contract states which applies. We will first try to resolve any dispute by discussion.'],
   ['Changes and contact', 'I may update these terms; the version agreed at the start of a project continues to apply to it. Questions can be sent to itspmlaskar@gmail.com.'],
 ];
 
