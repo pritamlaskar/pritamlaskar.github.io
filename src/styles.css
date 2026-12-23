@@ -358,3 +358,10 @@ h3 { font-size: 1.12rem; }
 .audiences__points li { position: relative; padding-left: 20px; font-size: .95rem; }
 .audiences__points li::before { content: ""; position: absolute; left: 0; top: .6em; width: 8px; height: 8px; background: var(--blue); }
 @media (max-width: 960px) { .audiences { grid-template-columns: 1fr; } }
+/* each card shares the row tracks, so tag, title, text and list line up across columns */
+.audiences > .card { display: grid; grid-row: span 4; grid-template-rows: subgrid; row-gap: 0; align-content: start; }
+.audiences > .card .site__tag { align-self: end; }
+.audiences__points { align-content: start; }
+/* three across or one column, never two plus an orphan */
+.grid.audiences { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+@media (max-width: 960px) { .grid.audiences { grid-template-columns: 1fr; } }
