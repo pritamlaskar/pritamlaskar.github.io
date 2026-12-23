@@ -127,7 +127,7 @@ export const jobs = [
     tools: ['n8n', 'SQL', 'Python', 'Claude Code', 'Contentful', 'Algolia', 'Snowflake', 'Replit', 'Salesforce', 'React', 'TypeScript', 'JavaScript', 'CSS'] },
   { role: 'Founder’s Office and Product', org: 2, when: 'Jan 2025 to Jun 2026', where: 'Remote · San Francisco, United States',
     text: 'Designed data structures and standardised schemas, implemented validation and integrity checks, and developed automation tools for bulk WhatsApp outreach.',
-    tools: ['Data structures', 'Schema design', 'Data validation', 'Automation', 'Airtable', 'JavaScript'] },
+    tools: ['Airtable', 'JavaScript', 'Node.js', 'Python', 'WhatsApp API', 'Wati', 'Twilio'] },
   { role: 'MIS Engineer', org: 3, when: 'Dec 2023 to Dec 2024', where: 'On-site · Dublin, Ireland',
     text: 'Reviewed large volumes of operational and inventory data, flagging errors and inconsistencies against quality standards. Worked with IT and operations teams to fix data problems and keep information accurate and available.',
     tools: ['Excel', 'Python', 'JavaScript', 'Power BI'] },
