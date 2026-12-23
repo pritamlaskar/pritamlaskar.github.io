@@ -32,6 +32,7 @@ export default function Layout({ base = '', children }: { base?: string; childre
               <a key={href} href={base + href} onClick={close}>{label}</a>
             ))}
             <a href="/privacy-policy.html" onClick={close}>Privacy</a>
+            <a href="/contact.html" onClick={close}>Contact</a>
             <a className="btn btn--primary btn--sm" href={base + '#book'} onClick={close}>Book a free call</a>
           </nav>
         </div>
@@ -41,13 +42,14 @@ export default function Layout({ base = '', children }: { base?: string; childre
 
       <footer className="footer">
         <div className="wrap footer__top">
-          <p>Automation, dashboards and technical content for companies that build.</p>
+          <p>Automation, dashboards and technical content for companies that make, build and move.</p>
           <a className="btn btn--light" href={base + '#book'}>Book a free call</a>
         </div>
         <div className="wrap footer__in">
           <span>© {new Date().getFullYear()} Pritam Laskar · AI and automation, data engineering and industrial digital strategy</span>
           <span className="footer__links">
             <a href={LINKEDIN} target="_blank" rel="noopener">LinkedIn</a>
+            <a href="/contact.html">Contact</a>
             <a href="/privacy-policy.html">Privacy Policy</a>
             <a href="#top">Back to top</a>
           </span>
