@@ -349,7 +349,7 @@ export default function Home() {
           <div>
             <p>I’m Pritam, an independent AI and automation specialist, data engineer and industrial digital strategist, working directly with teams in the US, UK and Europe.</p>
             <p>My background is data, automation and content, across Tesco Ireland, the United Nations, a YC backed startup and Crimson Education. That work taught me to map a process before automating it, and to check the data before anyone relies on it.</p>
-            <p>Today I build workflows, integrations and dashboards, and I design technical content for industrial brands, most recently Refrigerated Solutions Group, a commercial refrigeration manufacturer. AI helps with routine work. The decisions and the checking stay with people.</p>
+            <p>Today I build workflows, integrations and dashboards, and I design technical content for industrial brands, most recently Refrigerated Solutions Group, a commercial refrigeration manufacturer. AI helps with routine work. The decisions and the checking stay with humans.</p>
             <h3>Easy to work with</h3>
             <p>Based in Bangkok and working across US, UK and European time zones. Pay in USD, EUR or GBP via PayPal, Wise or local bank transfer. Details are shared securely on your invoice.</p>
           </div>
