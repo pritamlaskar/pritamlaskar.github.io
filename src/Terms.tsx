@@ -21,7 +21,7 @@ const terms: [string, string][] = [
   ['Independent contractor and general', 'I work as an independent contractor, not your employee, partner or agent. If any part of these terms is unenforceable, the rest still applies. Not enforcing a right does not waive it. Neither side may transfer the contract without the other’s consent.'],
   ['Using this website', 'The content of this website is for general information and may change. Please do not copy it or the client work shown here without permission. Links to other sites are outside my control.'],
   ['Governing law and disputes', 'I am based in both Thailand and India, so these terms are governed by the laws of either Thailand or India. Your proposal or contract states which applies. We will first try to resolve any dispute by discussion.'],
-  ['Changes and contact', 'I may update these terms; the version agreed at the start of a project continues to apply to it. Questions can be sent to itspmlaskar@gmail.com.'],
+  ['Changes to these terms', 'I may update these terms; the version agreed at the start of a project continues to apply to it. Questions can be sent to itspmlaskar@gmail.com.'],
 ];
 
 export default function Terms() {
@@ -45,6 +45,7 @@ export default function Terms() {
               </section>
             ))}
             <section className="terms__contact">
+              <h2>{terms.length + 1}. Contact</h2>
               <p><b>Pritam Laskar</b></p>
               <address><b>Thailand:</b><br />39 Si Lom Rd, Si Lom<br />Bangkok 10500, Thailand</address>
               <address><b>India:</b><br />Green Glen Layout, Bellandur<br />Bengaluru 560103, India</address>
