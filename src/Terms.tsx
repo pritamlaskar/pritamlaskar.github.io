@@ -44,6 +44,12 @@ export default function Terms() {
                 <p>{text}</p>
               </section>
             ))}
+            <section className="terms__contact">
+              <p><b>Pritam Laskar</b></p>
+              <address><b>Thailand:</b><br />39 Si Lom Rd, Si Lom<br />Bangkok 10500, Thailand</address>
+              <address><b>India:</b><br />Green Glen Layout, Bellandur<br />Bengaluru 560103, India</address>
+              <p><a href="mailto:itspmlaskar@gmail.com">itspmlaskar@gmail.com</a></p>
+            </section>
           </div>
         </section>
       </div>
