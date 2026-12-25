@@ -9,7 +9,7 @@ const plans = [
     text: 'For work already live that needs a fix or a hand. One request covers one issue or task, with a time agreed when you send it.',
     points: ['Bug fixes', 'Ad-hoc support and questions', 'API token and key rotation', 'Small changes and configuration updates', 'Checking that integrations and scheduled jobs still run', 'Larger new work is quoted as a project'],
     cta: 'Ask about maintenance' },
-  { tag: 'Monthly retainer', title: 'Tech Ops Partner', price: 'From $375', unit: 'per month, depending on your systems and priorities',
+  { tag: 'Monthly retainer', title: 'Tech Ops Partner', price: 'From $575', unit: 'per month, depending on your systems and priorities',
     text: 'For teams who want someone looking after their technology and thinking ahead, not only fixing what breaks.',
     points: ['Scheduled maintenance included at no extra cost', 'Unlimited bug fixes', 'Unlimited ad-hoc tasks and support', 'API token and key rotation', 'Proactive monitoring', 'Daily tech update reports', 'Brainstorming and planning support', 'Tech lifecycle management: reviewing, improving and retiring tools', 'Trying new technology where it earns its place', 'A running list of improvements, ranked by value'],
     cta: 'Discuss a retainer' },
