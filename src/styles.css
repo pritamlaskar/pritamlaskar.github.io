@@ -381,8 +381,8 @@ h3 { font-size: 1.12rem; }
 .wrap.terms { margin-inline: auto; max-width: 820px; }
 .terms section + section { margin-top: 32px; }
 .terms h2 { font-size: 1.25rem; margin-bottom: 8px; }
-/* nine header links no longer fit one row below this width */
-@media (max-width: 1100px) {
+/* header links no longer fit one row below this width */
+@media (max-width: 1180px) {
   .nav__toggle { display: block; }
   .nav__links { display: none; flex-direction: column; align-items: flex-start; width: 100%; gap: 14px; padding: 8px 0 20px; }
   .nav__links.is-open { display: flex; }
@@ -390,3 +390,19 @@ h3 { font-size: 1.12rem; }
 
 /* footer headline on one line; narrow screens wrap it evenly */
 .footer__top p { width: 100%; font-size: clamp(1.1rem, 2.05vw, 1.5rem); text-wrap: balance; }
+
+/* pricing page */
+.grid.plans { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.plans > .card { display: grid; grid-row: span 6; grid-template-rows: subgrid; row-gap: 0; }
+.plans h2 { font-size: 1.3rem; margin-block: 4px 16px; }
+.plans__price { margin-bottom: 14px; }
+.plans__price b { display: block; font-size: 1.9rem; letter-spacing: -.02em; color: var(--ink); }
+.plans__price span { font: 400 .78rem var(--mono); }
+.plans .audiences__points { align-content: start; margin-bottom: 22px; }
+.plans .btn { justify-self: start; align-self: end; }
+.rate { display: flex; align-items: center; gap: 36px; margin-top: 32px; padding: 28px 32px; border: 1px solid var(--blue); border-radius: var(--radius); background: var(--frost); }
+.rate__figure { flex: none; }
+.rate__figure span { display: block; font: 500 .78rem var(--mono); letter-spacing: .1em; text-transform: uppercase; color: var(--blue); }
+.rate__figure b { font-size: 2.6rem; letter-spacing: -.02em; }
+.rate__figure small { font-size: 1rem; font-weight: 500; }
+@media (max-width: 960px) { .grid.plans { grid-template-columns: 1fr; } .rate { flex-direction: column; align-items: flex-start; gap: 14px; } }
