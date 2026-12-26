@@ -4,6 +4,8 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
+  schedule:
+    - cron: '17 * * * *' # hourly: new videos and view counts
 
 permissions:
   contents: read
@@ -27,6 +29,7 @@ jobs:
           node-version: 24
           cache: npm
       - run: npm ci
+      - run: node scripts/fetch-videos.mjs
       - run: npm run build
       - uses: actions/upload-pages-artifact@v3
         with:
