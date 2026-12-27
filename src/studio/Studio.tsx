@@ -57,14 +57,20 @@ const offers = [
   ['Scene packs', 'Animated maps and 3D scenes for creators and EdTech teams to use in their own lessons.'],
 ];
 
-const Mark = () => (
-  <svg viewBox="0 0 40 40" width="32" height="32" aria-hidden="true">
-    <path d="M20 3c8 0 14 6 14 13.5C34 26 20 37 20 37S6 26 6 16.5C6 9 12 3 20 3z" fill="var(--gold)" />
-    <path d="M16.5 11v12l10-6z" fill="var(--sea)" />
+// the first "a" of Scranton is drawn as a peak with a play button
+const Peak = () => (
+  <svg className="s-logo__a" viewBox="0 0 112 100" aria-hidden="true">
+    <path d="M56 9L103 92H9Z" fill="var(--gold)" stroke="var(--gold)" strokeWidth="14" strokeLinejoin="round" />
+    <path d="M46 50L75 66L46 82Z" fill="var(--sea)" stroke="var(--sea)" strokeWidth="6" strokeLinejoin="round" />
   </svg>
 );
 
-const Wordmark = () => <span className="s-word"><Mark /><span>Scranton <em>Animation Lab</em></span></span>;
+const Wordmark = () => (
+  <span className="s-logo" role="img" aria-label="Scranton Animation Lab">
+    <span aria-hidden="true">Scr<Peak />nton</span>
+    <small aria-hidden="true">Animation Lab</small>
+  </span>
+);
 
 const Art = ({ name, small, eager }: { name: string; small?: boolean; eager?: boolean }) => (
   <img src={`/art/${name}${small ? '-s' : ''}.jpg`} alt="" width={small ? 720 : 1920} height={small ? 405 : 1080} loading={eager ? 'eager' : 'lazy'} />
