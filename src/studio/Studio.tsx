@@ -159,8 +159,10 @@ export default function Studio() {
 
   useEffect(() => { if (film) dialog.current?.showModal(); }, [film]);
 
-  const featured = films[0];
-  const next = films.slice(1, 4);
+  // "Now showing" keeps to engineering, ancient history and geopolitics: the newest one, then the next from each
+  const showing = ['stubbornlittlefort', 'lineofcollapse', 'coolgeopoliticsguy'];
+  const featured = films.find((f) => showing.includes(f.channel.slug)) ?? films[0];
+  const next = showing.flatMap((slug) => films.filter((f) => f.channel.slug === slug && f.id !== featured.id).slice(0, 1));
 
   return (
     <>
@@ -223,7 +225,7 @@ export default function Studio() {
                   <li key={f.id}>
                     <button onClick={() => setFilm(f)}>
                       <Still id={f.id} />
-                      <span><b>{f.title}</b><small>{f.channel.subject}</small></span>
+                      <span><b>{f.title}</b><small>{f.channel.name}</small></span>
                     </button>
                   </li>
                 ))}
@@ -271,7 +273,7 @@ export default function Studio() {
             {data.map((c) => <li key={c.slug}><a href={c.url} target="_blank" rel="noopener">{c.name}</a></li>)}
           </ul>
           <div className="s-foot__base">
-            <span>© {new Date().getFullYear()} Pritam Laskar. Cover art made with AI.</span>
+            <span>© {new Date().getFullYear()} Pritam Laskar.</span>
             <a href={LINKEDIN} target="_blank" rel="noopener">LinkedIn</a>
             <a href="/pricing.html">Pricing</a>
             <a href="/contact.html">Contact</a>

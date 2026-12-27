@@ -1,15 +1,8 @@
 import { useEffect, useRef, useState, type ReactNode } from 'react';
 import Layout from './Layout';
 import * as d from './data';
+import Booking from './Booking';
 import { useReveal } from './useReveal';
-
-const CALENDLY = 'https://calendly.com/itspmlaskar/get-to-know-call?hide_gdpr_banner=1&primary_color=0b5fd6';
-
-declare global {
-  interface Window {
-    Calendly?: { initInlineWidget: (options: { url: string; parentElement: HTMLElement }) => void };
-  }
-}
 
 function Section({ id, label, title, intro, tone, center, children }: {
   id: string; label: string; title: string; intro?: string; tone?: 'tint' | 'dark' | 'brand'; center?: boolean; children: ReactNode;
@@ -141,22 +134,7 @@ const Tags = ({ items }: { items: string[] }) => (
 );
 
 export default function Home() {
-  const calendar = useRef<HTMLDivElement>(null);
   useReveal();
-
-  useEffect(() => {
-    const parent = calendar.current!;
-    const script = document.createElement('script');
-    script.src = 'https://assets.calendly.com/assets/external/widget.js';
-    script.async = true;
-    // The widget only auto-starts if it loads before the page does, so start it here.
-    script.onload = () => window.Calendly?.initInlineWidget({ url: CALENDLY, parentElement: parent });
-    document.body.appendChild(script);
-    return () => {
-      script.remove();
-      parent.replaceChildren();
-    };
-  }, []);
 
   return (
     <Layout>
@@ -369,9 +347,7 @@ export default function Home() {
 
       <Section id="book" label="Let’s talk" title="Too many tools, or details to get right? Let’s talk." tone="brand" center
         intro="Book a free 15 minute call. Tell me what your team repeats and what must never be wrong, and I’ll tell you honestly where I can help.">
-        <div className="calendar" data-reveal>
-          <div ref={calendar} className="calendar__widget" />
-        </div>
+        <Booking />
       </Section>
     </Layout>
   );

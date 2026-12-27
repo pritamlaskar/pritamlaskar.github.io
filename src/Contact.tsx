@@ -1,4 +1,5 @@
 import Layout from './Layout';
+import Booking from './Booking';
 import { BEHANCE, LINKEDIN } from './data';
 
 const EMAIL = 'itspmlaskar@gmail.com';
@@ -22,6 +23,10 @@ export default function Contact() {
             <a className="btn btn--outline" href={BEHANCE} target="_blank" rel="noopener">Behance ↗</a>
           </div>
           <p className="contact__mail"><a href={`mailto:${EMAIL}`}>{EMAIL}</a></p>
+          <div className="contact__book" id="call">
+            <h2>Book a free 15 minute call</h2>
+            <Booking />
+          </div>
           <ul className="grid grid--2 contact__offices">
             {offices.map((o) => {
               const query = encodeURIComponent(o.lines.join(', '));

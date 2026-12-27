@@ -29,7 +29,8 @@ h2 { font-size: clamp(2rem, 4vw, 3.1rem); font-weight: 800; }
 .s-logo small { display: flex; margin-top: .22em; font: 700 .34em/1 var(--sans); letter-spacing: .42em; text-transform: uppercase; color: var(--muted); }
 .s-foot .s-logo { font-size: 2.6rem; }
 .s-nav { display: flex; align-items: center; gap: 26px; font-size: .95rem; font-weight: 500; }
-.s-nav a:hover { color: var(--gold); }
+.s-nav a:not(.s-nav__cta):hover { color: var(--gold); }
+.s-nav .s-nav__cta:hover { background: #ffd76a; }
 .s-nav .s-nav__cta { padding: 8px 20px; border-radius: 99px; background: var(--gold); color: var(--sea); font-weight: 700; }
 .s-menu { display: none; padding: 7px 16px; border: 1px solid var(--line); border-radius: 99px; font-weight: 700; }
 
@@ -62,8 +63,10 @@ h2 { font-size: clamp(2rem, 4vw, 3.1rem); font-weight: 800; }
 .s-bento li > div { padding: 24px; }
 .s-bento h3 { font-size: 1.7rem; }
 .s-bento p { color: #d3deea; font-size: .95rem; }
-.s-bento .s-bento__links { display: flex; flex-wrap: wrap; gap: 6px 18px; margin-top: 12px; }
-.s-bento__links a { border-bottom: 2px solid var(--gold); font-weight: 700; color: #fff; }
+.s-bento li > div > p:not(.s-bento__links) { min-height: 3.3em; margin-top: 6px; }
+.s-bento .s-bento__links { display: grid; justify-items: start; gap: 8px; margin-top: 14px; }
+.s-bento__links > * { line-height: 1.6; border-bottom: 2px solid transparent; }
+.s-bento__links a { border-bottom-color: var(--gold); font-weight: 700; color: #fff; }
 .s-soon { margin-top: 22px; color: var(--muted); }
 
 .s-play { position: absolute; top: 50%; left: 50%; translate: -50% -50%; display: grid; place-items: center; width: 56px; height: 56px; padding-left: 4px; border-radius: 50%; background: var(--gold); color: var(--sea); transition: scale .2s; }
