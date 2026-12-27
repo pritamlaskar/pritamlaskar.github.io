@@ -20,13 +20,14 @@ const thumb = (id: string) => `https://i.ytimg.com/vi/${id}/oardefault.jpg`;
 
 // cover art per channel, in the order the worlds are shown
 const art: [string, string][] = [
+  ['geographyfromscranton', 'land'],
   ['coolgeopoliticsguy', 'geo'],
   ['theeasterntheatre', 'history'],
-  ['stubbornlittlefort', 'eng'],
   ['lineofcollapse', 'medieval'],
+  ['stubbornlittlefort', 'eng'],
   ['upscprepindia', 'world'],
 ];
-const places = art.flatMap(([slug, img]) => worlds.filter((c) => c.slug === slug).map((c) => ({ c, img })));
+const places = art.flatMap(([slug, img]) => data.filter((c) => c.slug === slug).map((c) => ({ c, img })));
 
 // YouTube answers a missing vertical still with a tiny grey picture, so swap in the standard one
 const Still = ({ id, eager }: { id: string; eager?: boolean }) => {
@@ -38,10 +39,10 @@ const Still = ({ id, eager }: { id: string; eager?: boolean }) => {
 };
 
 const menu = [
-  ['#worlds', 'Worlds'],
-  ['#films', 'Films'],
+  ['#worlds', 'Subjects'],
+  ['#films', 'Videos'],
   ['#process', 'Process'],
-  ['#work', 'Work with us'],
+  ['#work', 'For schools'],
 ];
 
 const process = [
@@ -52,9 +53,9 @@ const process = [
 ];
 
 const offers = [
-  ['Chapter map films', 'Packs of 60 to 90 second films for textbooks, opened from a QR code on the page, in English and Hindi.'],
-  ['Explainers for NGOs', 'Short map and 3D explainers for heritage, climate and education programmes.'],
-  ['Scene packs', 'Animated maps and 3D scenes for creators and EdTech teams to use in their own lessons.'],
+  ['Curriculum map videos', 'Chapter-wise animated map videos of 60 to 90 seconds for geography and history lessons, in English and Hindi.'],
+  ['Textbook QR code videos', 'Short explainer videos that open from a QR code on the textbook page.'],
+  ['Classroom explainers', 'Animated maps and 3D scenes for teachers, EdTech courses and NGO education programmes.'],
 ];
 
 // the first "a" of Scranton is drawn as a peak with a play button
@@ -94,11 +95,13 @@ function Hero({ open }: { open: (f: Film) => void }) {
       ))}
       <div className="s-wrap s-hero__copy">
         <p className="s-label">{c.subject}</p>
-        <h1>Stories you can see from above.</h1>
-        <p>Animated map and 3D films about how the world works, how it was built and what happened there.</p>
+        <h1>Map and explainer videos for school topics.</h1>
+        <p>Educational animation for geography, history, geopolitics and engineering, so students can see where something happened and how it works.</p>
         <div className="s-actions">
-          <button className="s-btn s-btn--solid" onClick={() => open(films.find((f) => f.channel.slug === c.slug) ?? films[0])}>▶ Watch a {c.subject.toLowerCase()} film</button>
-          <a className="s-btn" href="#work">Work with us</a>
+          {c.videos.length
+            ? <button className="s-btn s-btn--solid" onClick={() => open(films.find((f) => f.channel.slug === c.slug)!)}>▶ Watch a sample video</button>
+            : <a className="s-btn s-btn--solid" href={c.url} target="_blank" rel="noopener">Visit the channel ↗</a>}
+          <a className="s-btn" href="#work">For schools and publishers</a>
         </div>
       </div>
       <ul className="s-wrap s-shelf" onMouseEnter={() => hold(true)} onMouseLeave={() => hold(false)}>
@@ -123,8 +126,8 @@ function Films({ open, filter, setFilter }: { open: (f: Film) => void; filter: s
   return (
     <section className="s-section" id="films">
       <div className="s-wrap">
-        <p className="s-label">Film library</p>
-        <h2>Fresh from the workbench</h2>
+        <p className="s-label">Video library</p>
+        <h2>Latest educational videos</h2>
         <div className="s-chips" role="group" aria-label="Filter by subject">
           <button aria-pressed={filter === 'all'} onClick={() => setFilter('all')}>All</button>
           {worlds.map((c) => <button key={c.slug} aria-pressed={filter === c.slug} onClick={() => setFilter(c.slug)}>{c.subject}</button>)}
@@ -141,7 +144,7 @@ function Films({ open, filter, setFilter }: { open: (f: Film) => void; filter: s
             </li>
           ))}
         </ul>
-        {count < all.length && <button className="s-btn s-more" onClick={() => setCount(count + 10)}>Show more films</button>}
+        {count < all.length && <button className="s-btn s-more" onClick={() => setCount(count + 10)}>Show more videos</button>}
       </div>
     </section>
   );
@@ -175,7 +178,7 @@ export default function Studio() {
         <Hero open={setFilm} />
 
         <dl className="s-wrap s-stats">
-          <div><dd>{totalFilms}</dd><dt>films published</dt></div>
+          <div><dd>{totalFilms}</dd><dt>videos published</dt></div>
           <div><dd>{compact(totalViews)}</dd><dt>views on YouTube</dt></div>
           <div><dd>{data.length}</dd><dt>channels</dt></div>
           <div><dd>2</dd><dt>languages: English and Hindi</dt></div>
@@ -183,9 +186,9 @@ export default function Studio() {
 
         <section className="s-section" id="worlds">
           <div className="s-wrap">
-            <p className="s-label">{places.length} worlds</p>
-            <h2>Pick somewhere to go</h2>
-            <p className="s-intro">Scranton Animation Lab is the animation studio of Pritam Laskar, working from Bangkok and Bengaluru. Each channel is its own world, with its own look.</p>
+            <p className="s-label">{places.length} channels</p>
+            <h2>Explore by subject</h2>
+            <p className="s-intro">Scranton Animation Lab is the animation studio of Pritam Laskar, working from Bangkok and Bengaluru. It makes curriculum-friendly map videos and animated explainers for classrooms, self study and exam preparation.</p>
             <ul className="s-bento">
               {places.map(({ c, img }) => (
                 <li key={img} data-reveal>
@@ -194,7 +197,7 @@ export default function Studio() {
                     <h3>{c.subject}</h3>
                     <p>{c.line}</p>
                     <p className="s-bento__links">
-                      <a href="#films" onClick={() => setFilter(c.slug)}>See the films</a>
+                      {c.videos.length ? <a href="#films" onClick={() => setFilter(c.slug)}>See the videos</a> : <span>New videos coming</span>}
                       <a href={c.url} target="_blank" rel="noopener">{c.name} ↗</a>
                     </p>
                   </div>
@@ -234,7 +237,7 @@ export default function Studio() {
         <section className="s-section s-route" id="process">
           <div className="s-wrap">
             <p className="s-label">Process</p>
-            <h2>The route from question to film</h2>
+            <h2>How an explainer video is made</h2>
             <ol>
               {process.map(([title, text], i) => (
                 <li key={title} data-reveal><span>{i + 1}</span><h3>{title}</h3><p>{text}</p></li>
@@ -246,9 +249,9 @@ export default function Studio() {
         <section className="s-section s-work" id="work">
           <div className="s-wrap s-work__in">
             <div>
-              <p className="s-label">Work with us</p>
-              <h2>For publishers, EdTech teams and NGOs</h2>
-              <p className="s-intro">You receive the final MP4, a clean master without captions or watermark, and map stills. The films shown here are original productions from our own channels, not client commissions.</p>
+              <p className="s-label">For schools and publishers</p>
+              <h2>Custom curriculum map videos and explainers</h2>
+              <p className="s-intro">For schools, textbook publishers, EdTech teams and NGOs. You receive the final MP4, a clean master without captions or watermark, and map stills. The videos shown here are original productions from our own channels, not client commissions.</p>
               <div className="s-actions">
                 <a className="s-btn s-btn--solid" href="/#book">Book a free 15 minute call</a>
                 <a className="s-btn" href="/contact.html">Ask about a project</a>

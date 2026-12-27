@@ -155,7 +155,7 @@ const pipeline = [
 ];
 
 const offers = [
-  ['Chapter map videos', 'Packs of 60 to 90 second map videos for textbooks, opened from a QR code on the page, in English and Hindi.'],
+  ['Curriculum map videos', 'Chapter-wise packs of 60 to 90 second map videos for textbooks, opened from a QR code on the page, in English and Hindi.'],
   ['Explainers for NGOs', 'Short map and 3D explainers for heritage, climate and education programmes.'],
   ['Scene packs', 'Animated maps and 3D scenes for creators and EdTech teams to use in their own lessons.'],
 ];
@@ -172,9 +172,9 @@ export default function EducationMaps() {
       <section className="mv-hero">
         <div className="wrap mv-hero__in">
           <div>
-            <p className="mv-kicker">For textbook publishers, EdTech and NGOs</p>
-            <h1>Map and Curriculum Visualization Lab</h1>
-            <p className="mv-lead">Animated maps and 3D explainers that help students see where something happened and how something works.</p>
+            <p className="mv-kicker">For schools, textbook publishers, EdTech and NGOs</p>
+            <h1>Curriculum Map and Explainer Videos</h1>
+            <p className="mv-lead">Educational animated map videos and 3D explainer videos that help students see where something happened and how something works.</p>
             <div className="actions">
               <a className="btn btn--light" href="#reel">Watch the reel</a>
               <a className="btn mv-ghost" href="/#book">Book a free 15 minute call</a>
@@ -224,7 +224,7 @@ export default function EducationMaps() {
       <section className="mv mv--tint" id="reel">
         <div className="wrap">
           <h2>Animated map and 3D explainer video portfolio</h2>
-          <p className="mv-intro">Educational animation for geography, history, engineering and exam preparation. These are original productions from my own channels, not client commissions, shown newest first with YouTube view counts updated through the day.</p>
+          <p className="mv-intro">Educational animation for geography, history, geopolitics, engineering and exam preparation. These are original productions from my own channels, not client commissions, shown newest first with YouTube view counts updated through the day.</p>
           <Reel now={now} {...player} />
         </div>
       </section>
