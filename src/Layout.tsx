@@ -31,7 +31,7 @@ export default function Layout({ base = '', children }: { base?: string; childre
             {links.map(([href, label]) => (
               <a key={href} href={base + href} onClick={close}>{label}</a>
             ))}
-            <a href="/education-maps.html" onClick={close}>Map Videos</a>
+            <a href="/scranton-animation-lab/" onClick={close}>Animation Lab</a>
             <a href="/pricing.html" onClick={close}>Pricing</a>
             <a href="/privacy-policy.html" onClick={close}>Privacy</a>
             <a href="/terms.html" onClick={close}>Terms</a>

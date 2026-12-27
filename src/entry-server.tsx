@@ -1,4 +1,5 @@
 import { renderToString } from 'react-dom/server';
+import Studio from './studio/Studio';
 import Home from './Home';
 import Privacy from './Privacy';
 import Contact from './Contact';
@@ -7,6 +8,7 @@ import Pricing from './Pricing';
 import EducationMaps from './EducationMaps';
 
 export const pages = {
+  'scranton-animation-lab/index.html': () => renderToString(<Studio />),
   'education-maps.html': () => renderToString(<EducationMaps />),
   'index.html': () => renderToString(<Home />),
   'pricing.html': () => renderToString(<Pricing />),
