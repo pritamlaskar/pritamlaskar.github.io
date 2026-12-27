@@ -18,13 +18,15 @@ const compact = (n: number) => new Intl.NumberFormat('en', { notation: 'compact'
 const date = (iso: string) => new Date(iso).toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC' });
 const thumb = (id: string) => `https://i.ytimg.com/vi/${id}/oardefault.jpg`;
 
-/** The newest films of one channel, repeated if it has fewer than asked for. */
-const reelOf = (slug: string, count = 3) => {
-  const own = films.filter((f) => f.channel.slug === slug);
-  return own.length ? Array.from({ length: count }, (_, i) => own[i % own.length]) : films.slice(0, count);
-};
-const has = (slug: string) => worlds.some((c) => c.slug === slug);
-const still = (slug: string, i = 0) => (reelOf(has(slug) ? slug : worlds[0].slug, i + 1)[i]).id;
+// cover art per channel, in the order the worlds are shown
+const art: [string, string][] = [
+  ['coolgeopoliticsguy', 'geo'],
+  ['theeasterntheatre', 'history'],
+  ['stubbornlittlefort', 'eng'],
+  ['lineofcollapse', 'medieval'],
+  ['upscprepindia', 'world'],
+];
+const places = art.flatMap(([slug, img]) => worlds.filter((c) => c.slug === slug).map((c) => ({ c, img })));
 
 // YouTube answers a missing vertical still with a tiny grey picture, so swap in the standard one
 const Still = ({ id, eager }: { id: string; eager?: boolean }) => {
@@ -36,17 +38,10 @@ const Still = ({ id, eager }: { id: string; eager?: boolean }) => {
 };
 
 const menu = [
+  ['#worlds', 'Worlds'],
   ['#films', 'Films'],
-  ['#worlds', 'Our worlds'],
-  ['#studio', 'The studio'],
-  ['#process', 'How we make them'],
+  ['#process', 'Process'],
   ['#work', 'Work with us'],
-];
-
-const tiles = [
-  { href: '#worlds', title: ['Worlds worth', 'exploring'], label: 'What we make', id: still('coolgeopoliticsguy', 1) },
-  { href: '#process', title: ['Built in code,', 'rendered in 3D'], label: 'How we make them', id: still('stubbornlittlefort', 0) },
-  { href: '#work', title: ['Made for', 'classrooms'], label: 'Work with us', id: still('upscprepindia', 2) },
 ];
 
 const process = [
@@ -63,68 +58,70 @@ const offers = [
 ];
 
 const Mark = () => (
-  <svg viewBox="0 0 40 40" width="34" height="34" aria-hidden="true">
-    <circle cx="20" cy="20" r="17" fill="none" stroke="currentColor" strokeWidth="2.5" />
-    <ellipse cx="20" cy="20" rx="7.5" ry="17" fill="none" stroke="currentColor" strokeWidth="1.5" />
-    <path d="M16 13.5v13L28 20z" fill="var(--accent)" />
+  <svg viewBox="0 0 40 40" width="32" height="32" aria-hidden="true">
+    <path d="M20 3c8 0 14 6 14 13.5C34 26 20 37 20 37S6 26 6 16.5C6 9 12 3 20 3z" fill="var(--gold)" />
+    <path d="M16.5 11v12l10-6z" fill="var(--sea)" />
   </svg>
 );
 
-const Wordmark = () => (
-  <span className="s-word"><Mark /><span><b>Scranton</b> Animation Lab</span></span>
+const Wordmark = () => <span className="s-word"><Mark /><span>Scranton <em>Animation Lab</em></span></span>;
+
+const Art = ({ name, small, eager }: { name: string; small?: boolean; eager?: boolean }) => (
+  <img src={`/art/${name}${small ? '-s' : ''}.jpg`} alt="" width={small ? 720 : 1920} height={small ? 405 : 1080} loading={eager ? 'eager' : 'lazy'} />
 );
 
 function Hero({ open }: { open: (f: Film) => void }) {
   const [at, setAt] = useState(0);
   const [held, hold] = useState(false);
-  const step = (n: number) => setAt((i) => (i + n + worlds.length) % worlds.length);
+  const { c } = places[at];
 
   useEffect(() => {
     if (held || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-    const timer = setTimeout(() => step(1), 6500);
+    const timer = setTimeout(() => setAt((i) => (i + 1) % places.length), 6500);
     return () => clearTimeout(timer);
   }, [at, held]);
 
   return (
-    <section className="s-hero" aria-roledescription="carousel" aria-label="Featured worlds"
-      onMouseEnter={() => hold(true)} onMouseLeave={() => hold(false)} onFocus={() => hold(true)} onBlur={() => hold(false)}>
-      <h1 className="s-sr">Scranton Animation Lab: animated map and 3D films</h1>
-      {worlds.map((c, i) => (
-        <div key={c.slug} className={i === at ? 's-slide is-on' : 's-slide'} aria-hidden={i !== at}>
-          {reelOf(c.slug).map((f, k) => (
-            <button key={k} tabIndex={i === at ? 0 : -1} onClick={() => open(f)} aria-label={`Play: ${f.title}`}>
-              <Still id={f.id} eager={i === 0} />
-            </button>
-          ))}
-          <div className="s-slide__title">
-            <h2>{c.subject}</h2>
-            <p>{c.name}</p>
-          </div>
-        </div>
+    <section className={held ? 's-hero is-held' : 's-hero'} aria-label="Featured worlds">
+      {places.map((p, i) => (
+        <div key={p.img} className={i === at ? 's-hero__art is-on' : 's-hero__art'}><Art name={p.img} eager={i === 0} /></div>
       ))}
-      <button className="s-arrow s-arrow--prev" onClick={() => step(-1)} aria-label="Previous">‹</button>
-      <button className="s-arrow s-arrow--next" onClick={() => step(1)} aria-label="Next">›</button>
-      <div className="s-dots">
-        {worlds.map((c, i) => <button key={c.slug} aria-label={c.subject} aria-current={i === at} onClick={() => setAt(i)} />)}
+      <div className="s-wrap s-hero__copy">
+        <p className="s-label">{c.subject}</p>
+        <h1>Stories you can see from above.</h1>
+        <p>Animated map and 3D films about how the world works, how it was built and what happened there.</p>
+        <div className="s-actions">
+          <button className="s-btn s-btn--solid" onClick={() => open(films.find((f) => f.channel.slug === c.slug) ?? films[0])}>▶ Watch a {c.subject.toLowerCase()} film</button>
+          <a className="s-btn" href="#work">Work with us</a>
+        </div>
       </div>
+      <ul className="s-wrap s-shelf" onMouseEnter={() => hold(true)} onMouseLeave={() => hold(false)}>
+        {places.map((p, i) => (
+          <li key={p.img}>
+            <button aria-pressed={i === at} onClick={() => setAt(i)}>
+              <Art name={p.img} small eager />
+              <span>{p.c.subject}</span>
+            </button>
+          </li>
+        ))}
+      </ul>
     </section>
   );
 }
 
-function Films({ open }: { open: (f: Film) => void }) {
-  const [filter, setFilter] = useState('all');
-  const [count, setCount] = useState(12);
+function Films({ open, filter, setFilter }: { open: (f: Film) => void; filter: string; setFilter: (s: string) => void }) {
+  const [count, setCount] = useState(10);
   const all = filter === 'all' ? films : films.filter((f) => f.channel.slug === filter);
-  const pick = (slug: string) => { setFilter(slug); setCount(12); };
+  useEffect(() => setCount(10), [filter]);
 
   return (
-    <section className="s-films" id="films">
+    <section className="s-section" id="films">
       <div className="s-wrap">
-        <p className="s-label">The films</p>
-        <h2>Newest from the lab</h2>
+        <p className="s-label">Film library</p>
+        <h2>Fresh from the workbench</h2>
         <div className="s-chips" role="group" aria-label="Filter by subject">
-          <button aria-pressed={filter === 'all'} onClick={() => pick('all')}>All</button>
-          {worlds.map((c) => <button key={c.slug} aria-pressed={filter === c.slug} onClick={() => pick(c.slug)}>{c.subject}</button>)}
+          <button aria-pressed={filter === 'all'} onClick={() => setFilter('all')}>All</button>
+          {worlds.map((c) => <button key={c.slug} aria-pressed={filter === c.slug} onClick={() => setFilter(c.slug)}>{c.subject}</button>)}
         </div>
         <ul className="s-grid">
           {all.slice(0, count).map((f) => (
@@ -138,7 +135,7 @@ function Films({ open }: { open: (f: Film) => void }) {
             </li>
           ))}
         </ul>
-        {count < all.length && <button className="s-btn" onClick={() => setCount(count + 12)}>Show more films</button>}
+        {count < all.length && <button className="s-btn s-more" onClick={() => setCount(count + 10)}>Show more films</button>}
       </div>
     </section>
   );
@@ -147,98 +144,91 @@ function Films({ open }: { open: (f: Film) => void }) {
 export default function Studio() {
   useReveal();
   const [nav, setNav] = useState(false);
+  const [filter, setFilter] = useState('all');
   const [film, setFilm] = useState<Film | null>(null);
   const dialog = useRef<HTMLDialogElement>(null);
 
   useEffect(() => { if (film) dialog.current?.showModal(); }, [film]);
-  useEffect(() => {
-    if (!nav) return;
-    const esc = (e: KeyboardEvent) => e.key === 'Escape' && setNav(false);
-    addEventListener('keydown', esc);
-    return () => removeEventListener('keydown', esc);
-  }, [nav]);
 
   const featured = films[0];
+  const next = films.slice(1, 4);
 
   return (
     <>
       <header className="s-bar">
-        <button className="s-menu" aria-expanded={nav} aria-controls="s-nav" aria-label={nav ? 'Close menu' : 'Open menu'} onClick={() => setNav(!nav)}>
-          {nav ? '✕' : <><i /><i /><i /></>}
-        </button>
         <a href="#top" aria-label="Scranton Animation Lab, top of page"><Wordmark /></a>
-        <a className="s-bar__cta" href="/#book">Book a call</a>
+        <button className="s-menu" aria-expanded={nav} aria-controls="s-nav" onClick={() => setNav(!nav)}>{nav ? 'Close' : 'Menu'}</button>
+        <nav id="s-nav" className={nav ? 's-nav is-open' : 's-nav'} aria-label="Primary">
+          {menu.map(([href, label]) => <a key={href} href={href} onClick={() => setNav(false)}>{label}</a>)}
+          <a href="/">Main site</a>
+          <a className="s-nav__cta" href="/#book">Book a call</a>
+        </nav>
       </header>
-
-      <nav id="s-nav" className={nav ? 's-nav is-open' : 's-nav'} aria-label="Primary">
-        {menu.map(([href, label]) => <a key={href} href={href} onClick={() => setNav(false)}>{label}</a>)}
-        <a href="/contact.html">Contact</a>
-        <a className="s-nav__small" href="/">Pritam Laskar, main site ↗</a>
-      </nav>
 
       <main id="top">
         <Hero open={setFilm} />
 
-        <div className="s-trio">
-          {tiles.map((t) => (
-            <a key={t.label} href={t.href} className="s-tile">
-              <Still id={t.id} />
-              <span className="s-tile__text">
-                <b>{t.title.map((line) => <span key={line}>{line}</span>)}</b>
-                <small>{t.label}</small>
-              </span>
-            </a>
-          ))}
-        </div>
+        <dl className="s-wrap s-stats">
+          <div><dd>{totalFilms}</dd><dt>films published</dt></div>
+          <div><dd>{compact(totalViews)}</dd><dt>views on YouTube</dt></div>
+          <div><dd>{data.length}</dd><dt>channels</dt></div>
+          <div><dd>2</dd><dt>languages: English and Hindi</dt></div>
+        </dl>
 
-        <section className="s-statement" id="studio">
-          <div className="s-wrap" data-reveal>
-            <h2>Telling true stories with maps, models and motion</h2>
-            <p>Scranton Animation Lab is the animation studio of Pritam Laskar, working from Bangkok and Bengaluru. It makes short films about geography, history, engineering and exam preparation, so viewers can see where something happened and how something works.</p>
-            <dl>
-              <div><dt>Films published</dt><dd>{totalFilms}</dd></div>
-              <div><dt>Views on YouTube</dt><dd>{compact(totalViews)}</dd></div>
-              <div><dt>Channels</dt><dd>{data.length}</dd></div>
-              <div><dt>Languages</dt><dd>2</dd></div>
-            </dl>
-          </div>
-        </section>
-
-        <section className="s-premiere" aria-label="Latest film">
-          <div className="s-premiere__bg" aria-hidden="true"><Still id={featured.id} /></div>
-          <button onClick={() => setFilm(featured)} aria-label={`Play: ${featured.title}`}>
-            <Still id={featured.id} />
-            <span className="s-play" aria-hidden="true">▶</span>
-          </button>
-          <div>
-            <p className="s-label">Latest film</p>
-            <h2>{featured.title}</h2>
-            <p>{featured.channel.name} · {date(featured.published)}</p>
-          </div>
-        </section>
-
-        <Films open={setFilm} />
-
-        <section id="worlds" aria-label="Our worlds">
-          <div className="s-trio s-trio--worlds">
-            {worlds.map((c) => (
-              <a key={c.slug} href={c.url} target="_blank" rel="noopener" className="s-tile">
-                <Still id={still(c.slug)} />
-                <span className="s-tile__text">
-                  <b><span>{c.subject}</span></b>
-                  <small>{c.name}</small>
-                  <em>{c.line}</em>
-                </span>
-              </a>
-            ))}
-          </div>
-          {soon.length > 0 && <p className="s-soon">In production: {soon.map((c) => `${c.name} (${c.subject.toLowerCase()})`).join(' and ')}</p>}
-        </section>
-
-        <section className="s-process" id="process">
+        <section className="s-section" id="worlds">
           <div className="s-wrap">
-            <p className="s-label">How we make them</p>
-            <h2>From question to film</h2>
+            <p className="s-label">{places.length} worlds</p>
+            <h2>Pick somewhere to go</h2>
+            <p className="s-intro">Scranton Animation Lab is the animation studio of Pritam Laskar, working from Bangkok and Bengaluru. Each channel is its own world, with its own look.</p>
+            <ul className="s-bento">
+              {places.map(({ c, img }) => (
+                <li key={img} data-reveal>
+                  <Art name={img} small />
+                  <div>
+                    <h3>{c.subject}</h3>
+                    <p>{c.line}</p>
+                    <p className="s-bento__links">
+                      <a href="#films" onClick={() => setFilter(c.slug)}>See the films</a>
+                      <a href={c.url} target="_blank" rel="noopener">{c.name} ↗</a>
+                    </p>
+                  </div>
+                </li>
+              ))}
+            </ul>
+            {soon.length > 0 && <p className="s-soon">In production: {soon.map((c) => `${c.name} (${c.subject.toLowerCase()})`).join(' and ')}</p>}
+          </div>
+        </section>
+
+        <section className="s-section s-now" aria-label="Latest film">
+          <div className="s-wrap s-now__in">
+            <button className="s-now__screen" onClick={() => setFilm(featured)} aria-label={`Play: ${featured.title}`}>
+              <Still id={featured.id} />
+              <span className="s-play" aria-hidden="true">▶</span>
+            </button>
+            <div>
+              <p className="s-label">Now showing</p>
+              <h2>{featured.title}</h2>
+              <p className="s-intro">{featured.channel.name} · {date(featured.published)}</p>
+              <ul className="s-next">
+                {next.map((f) => (
+                  <li key={f.id}>
+                    <button onClick={() => setFilm(f)}>
+                      <Still id={f.id} />
+                      <span><b>{f.title}</b><small>{f.channel.subject}</small></span>
+                    </button>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          </div>
+        </section>
+
+        <Films open={setFilm} filter={filter} setFilter={setFilter} />
+
+        <section className="s-section s-route" id="process">
+          <div className="s-wrap">
+            <p className="s-label">Process</p>
+            <h2>The route from question to film</h2>
             <ol>
               {process.map(([title, text], i) => (
                 <li key={title} data-reveal><span>{i + 1}</span><h3>{title}</h3><p>{text}</p></li>
@@ -247,18 +237,20 @@ export default function Studio() {
           </div>
         </section>
 
-        <section className="s-work" id="work">
-          <div className="s-wrap">
-            <p className="s-label">Work with us</p>
-            <h2>For publishers, EdTech teams and NGOs</h2>
+        <section className="s-section s-work" id="work">
+          <div className="s-wrap s-work__in">
+            <div>
+              <p className="s-label">Work with us</p>
+              <h2>For publishers, EdTech teams and NGOs</h2>
+              <p className="s-intro">You receive the final MP4, a clean master without captions or watermark, and map stills. The films shown here are original productions from our own channels, not client commissions.</p>
+              <div className="s-actions">
+                <a className="s-btn s-btn--solid" href="/#book">Book a free 15 minute call</a>
+                <a className="s-btn" href="/contact.html">Ask about a project</a>
+              </div>
+            </div>
             <ul>
               {offers.map(([title, text]) => <li key={title} data-reveal><h3>{title}</h3><p>{text}</p></li>)}
             </ul>
-            <p>You receive the final MP4, a clean master without captions or watermark, and map stills. The films shown here are original productions from our own channels, not client commissions.</p>
-            <div className="s-actions">
-              <a className="s-btn s-btn--solid" href="/#book">Book a free 15 minute call</a>
-              <a className="s-btn" href="/contact.html">Ask about a project</a>
-            </div>
           </div>
         </section>
       </main>
@@ -270,12 +262,12 @@ export default function Studio() {
             {data.map((c) => <li key={c.slug}><a href={c.url} target="_blank" rel="noopener">{c.name}</a></li>)}
           </ul>
           <div className="s-foot__base">
-            <span>© {new Date().getFullYear()} Pritam Laskar</span>
+            <span>© {new Date().getFullYear()} Pritam Laskar. Cover art made with AI.</span>
             <a href={LINKEDIN} target="_blank" rel="noopener">LinkedIn</a>
             <a href="/pricing.html">Pricing</a>
+            <a href="/contact.html">Contact</a>
             <a href="/terms.html">Terms</a>
             <a href="/privacy-policy.html">Privacy</a>
-            <a href="#top">Back to top</a>
           </div>
         </div>
       </footer>
