@@ -10,7 +10,6 @@ const worlds = data.filter((c) => c.videos.length);
 const films: Film[] = worlds
   .flatMap((c) => c.videos.map((v) => ({ ...v, channel: c })))
   .sort((a, b) => b.published.localeCompare(a.published));
-const soon = data.filter((c) => !c.videos.length);
 const totalViews = data.reduce((n, c) => n + c.totalViews, 0);
 const totalFilms = data.reduce((n, c) => n + c.totalVideos, 0);
 
@@ -26,6 +25,7 @@ const art: [string, string][] = [
   ['lineofcollapse', 'medieval'],
   ['stubbornlittlefort', 'eng'],
   ['upscprepindia', 'world'],
+  ['mathematicsfromscranton', 'math'],
 ];
 const places = art.flatMap(([slug, img]) => data.filter((c) => c.slug === slug).map((c) => ({ c, img })));
 
@@ -96,7 +96,7 @@ function Hero({ open }: { open: (f: Film) => void }) {
       <div className="s-wrap s-hero__copy">
         <p className="s-label">{c.subject}</p>
         <h1>Map and explainer videos for school topics.</h1>
-        <p>Educational animation for geography, history, geopolitics and engineering, so students can see where something happened and how it works.</p>
+        <p>Educational animation for geography, history, geopolitics, engineering and mathematics, so students can see where something happened and how it works.</p>
         <div className="s-actions">
           {c.videos.length
             ? <button className="s-btn s-btn--solid" onClick={() => open(films.find((f) => f.channel.slug === c.slug)!)}>▶ Watch a sample video</button>
@@ -194,7 +194,7 @@ export default function Studio() {
             <ul className="s-bento">
               {places.map(({ c, img }) => (
                 <li key={img} data-reveal>
-                  <Art name={img} small />
+                  <Art name={img} small={img !== 'math'} />
                   <div>
                     <h3>{c.subject}</h3>
                     <p>{c.line}</p>
@@ -206,7 +206,6 @@ export default function Studio() {
                 </li>
               ))}
             </ul>
-            {soon.length > 0 && <p className="s-soon">In production: {soon.map((c) => `${c.name} (${c.subject.toLowerCase()})`).join(' and ')}</p>}
           </div>
         </section>
 

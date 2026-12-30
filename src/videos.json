@@ -6,10 +6,77 @@
   "line": "Map explainers on monsoons, deserts, mountains, rivers and lakes.",
   "id": "UCTPrPCIa7sjDmSLWg63RSvQ",
   "url": "https://www.youtube.com/channel/UCTPrPCIa7sjDmSLWg63RSvQ",
-  "videos": [],
+  "videos": [
+   {
+    "id": "KScYGCrnANQ",
+    "title": "How Deep Is the Mariana Trench?",
+    "published": "2026-12-30T14:30:51+00:00",
+    "views": 767
+   },
+   {
+    "id": "hUb9FNgrVIU",
+    "title": "Why Can't You Sink in the Dead Sea?",
+    "published": "2026-12-30T08:31:03+00:00",
+    "views": 1191
+   },
+   {
+    "id": "yRlnAd973ug",
+    "title": "Why Is Iceland Splitting Apart?",
+    "published": "2026-12-30T02:31:00+00:00",
+    "views": 1048
+   },
+   {
+    "id": "Z3BQXw28fKM",
+    "title": "How Did the Nile Delta Form?",
+    "published": "2026-12-29T20:30:45+00:00",
+    "views": 1298
+   },
+   {
+    "id": "S0SWwm5rnWw",
+    "title": "How Was the Grand Canyon Formed?",
+    "published": "2026-12-29T14:30:54+00:00",
+    "views": 1119
+   },
+   {
+    "id": "V0LOIuAuwHg",
+    "title": "How Is Soil Made?",
+    "published": "2026-12-29T08:31:02+00:00",
+    "views": 1552
+   },
+   {
+    "id": "A-HaJz0W_9Q",
+    "title": "What Is the Ring of Fire?",
+    "published": "2026-12-29T02:30:51+00:00",
+    "views": 1359
+   },
+   {
+    "id": "8A9kTXfUtBA",
+    "title": "Why Is the Sahara a Desert?",
+    "published": "2026-12-28T20:30:47+00:00",
+    "views": 1270
+   },
+   {
+    "id": "5y4NV8U9F1I",
+    "title": "Why Does Canada Have So Many Lakes?",
+    "published": "2026-12-28T14:31:07+00:00",
+    "views": 1379
+   },
+   {
+    "id": "Yq2FM7RBPKU",
+    "title": "Why Are There Sea Fossils on Mount Everest?",
+    "published": "2026-12-28T08:30:40+00:00",
+    "views": 1434
+   },
+   {
+    "id": "YPVvaWVsYAo",
+    "title": "How a Monsoon Is Built",
+    "published": "2026-12-28T02:30:50+00:00",
+    "views": 1259
+   }
+  ],
   "avatar": "https://yt3.googleusercontent.com/orC6n5WupP1oPLamQEi0ryctJgu9uAWXwS_brKfFR34vqkZUC050SVryc8MSvvD0JproxIO_tg=s176-c-k-c0x00ffffff-no-rj",
-  "totalViews": 0,
-  "totalVideos": 0
+  "totalViews": 13676,
+  "totalVideos": 11
  },
  {
   "slug": "coolgeopoliticsguy",
@@ -20,99 +87,99 @@
   "url": "https://www.youtube.com/channel/UC5q_LzQbhDO65KOghgKrnSw",
   "videos": [
    {
+    "id": "gwfFL_Ed89o",
+    "title": "Mauritania's Giant Desert Train",
+    "published": "2026-12-30T14:31:00+00:00",
+    "views": 5
+   },
+   {
+    "id": "1DTFXOtAVCE",
+    "title": "How China Controls Rare Earths",
+    "published": "2026-12-30T08:31:11+00:00",
+    "views": 24
+   },
+   {
+    "id": "lHBAwNQCTXg",
+    "title": "Why Saudi Arabia Stopped Growing Its Wheat",
+    "published": "2026-12-30T02:31:15+00:00",
+    "views": 20
+   },
+   {
+    "id": "rSytl8lWtVY",
+    "title": "Why Paraguay Has Power to Spare",
+    "published": "2026-12-29T20:30:45+00:00",
+    "views": 61
+   },
+   {
+    "id": "J5n9gIj6jUI",
+    "title": "How Ecuador's Shrimp Overtook Its Oil",
+    "published": "2026-12-29T14:31:12+00:00",
+    "views": 72
+   },
+   {
+    "id": "EUiNS7fI9dQ",
+    "title": "Why Slovakia Builds So Many Cars",
+    "published": "2026-12-29T08:30:49+00:00",
+    "views": 165
+   },
+   {
+    "id": "VDduOP7rkA0",
+    "title": "Why Canada Rules the Maple Syrup World",
+    "published": "2026-12-29T02:30:56+00:00",
+    "views": 162
+   },
+   {
+    "id": "EhGeMhPbOQE",
+    "title": "Why the World's Data Depends on Thailand",
+    "published": "2026-12-28T20:31:03+00:00",
+    "views": 61
+   },
+   {
+    "id": "QfwieXabb10",
+    "title": "Why Mongolia's Coal Goes to China",
+    "published": "2026-12-28T14:31:10+00:00",
+    "views": 95
+   },
+   {
+    "id": "FtvQgXLmSqw",
+    "title": "How Malaysia Became the Rubber Glove Giant",
+    "published": "2026-12-28T08:31:05+00:00",
+    "views": 68
+   },
+   {
+    "id": "SEfrOXTHPiA",
+    "title": "Why Colombia Sends Flowers to the World",
+    "published": "2026-12-28T02:31:05+00:00",
+    "views": 29
+   },
+   {
+    "id": "Jht8Xm45Elw",
+    "title": "Why Iceland Is a Big Aluminium Maker",
+    "published": "2026-12-27T18:31:54+00:00",
+    "views": 307
+   },
+   {
     "id": "R3mK2j9mFjo",
     "title": "How Peru's Anchovies Feed the World's Fish Farms",
     "published": "2026-12-27T10:30:51+00:00",
-    "views": 438
+    "views": 726
    },
    {
     "id": "H8NSoJjIgls",
     "title": "Why Ireland Rents Planes to the World",
     "published": "2026-12-27T02:30:57+00:00",
-    "views": 276
+    "views": 360
    },
    {
     "id": "rF549mZPxUA",
     "title": "Why Filipinos Keep World Shipping Moving",
     "published": "2026-12-26T17:30:27+00:00",
-    "views": 408
-   },
-   {
-    "id": "YzSSngYoMmg",
-    "title": "Why Portugal Rules the World's Cork",
-    "published": "2026-12-26T12:30:48+00:00",
-    "views": 1317
-   },
-   {
-    "id": "s67QgFmSVvc",
-    "title": "Why Botswana Runs on Diamonds",
-    "published": "2026-12-26T07:30:38+00:00",
-    "views": 535
-   },
-   {
-    "id": "kUKpoSKzLI4",
-    "title": "How Guyana Became an Oil Giant",
-    "published": "2026-12-26T02:30:41+00:00",
-    "views": 1066
-   },
-   {
-    "id": "AELtSqnkmp8",
-    "title": "New Zealand: The Country That Ships Milk",
-    "published": "2026-12-25T17:31:03+00:00",
-    "views": 638
-   },
-   {
-    "id": "OZ4DRZy_Ux4",
-    "title": "Finland: The Country That Breaks The Ice",
-    "published": "2026-12-25T12:30:41+00:00",
-    "views": 1016
-   },
-   {
-    "id": "OflNr1hs38k",
-    "title": "Madagascar: Where Your Vanilla Comes From",
-    "published": "2026-12-25T07:30:35+00:00",
-    "views": 1005
-   },
-   {
-    "id": "G4g9kYV_zjA",
-    "title": "China: The City That Makes Christmas",
-    "published": "2026-12-25T02:30:46+00:00",
-    "views": 1020
-   },
-   {
-    "id": "WFc4W5G6bZo",
-    "title": "Argentina: The Country That Feeds Farm Animals",
-    "published": "2026-12-24T12:30:44+00:00",
-    "views": 704
-   },
-   {
-    "id": "1HYtrTvym1Q",
-    "title": "South Africa: Where Platinum Comes From",
-    "published": "2026-12-24T07:30:30+00:00",
-    "views": 1172
-   },
-   {
-    "id": "TdZrrsnFFns",
-    "title": "Taiwan: The Island That Makes The World's Chips",
-    "published": "2026-12-24T02:30:31+00:00",
-    "views": 123
-   },
-   {
-    "id": "lla6rEc496M",
-    "title": "Egypt: The Canal Where 12% Of Trade Passes",
-    "published": "2026-12-23T12:30:24+00:00",
-    "views": 1013
-   },
-   {
-    "id": "m7nCXS6X1nE",
-    "title": "South Korea: The Country Behind Phone Memory",
-    "published": "2026-12-23T07:30:34+00:00",
-    "views": 361
+    "views": 646
    }
   ],
   "avatar": "https://yt3.googleusercontent.com/pzrM0rcIJG86KG_dvtqHBvuEsjSoxpv2bQ1NRAXEr-OB1eZimyol6LGSpfPRIOMcT3a9vjVjlMY=s176-c-k-c0x00ffffff-no-rj",
-  "totalViews": 89515,
-  "totalVideos": 86
+  "totalViews": 92991,
+  "totalVideos": 98
  },
  {
   "slug": "theeasterntheatre",
@@ -123,99 +190,99 @@
   "url": "https://www.youtube.com/channel/UC-xVwbTWeCeV2tiuLXyyrkg",
   "videos": [
    {
+    "id": "zjXnciETR1Y",
+    "title": "He Had to Fight for the Right to Fight",
+    "published": "2026-12-30T14:31:01+00:00",
+    "views": 312
+   },
+   {
+    "id": "20JftHKqcEw",
+    "title": "The Gurkha Who Fought On With One Hand",
+    "published": "2026-12-30T08:31:12+00:00",
+    "views": 964
+   },
+   {
+    "id": "a29B5WmHMxg",
+    "title": "The Girl Scout Who Carried a Flag Into Battle",
+    "published": "2026-12-30T02:31:42+00:00",
+    "views": 130
+   },
+   {
+    "id": "bUxqONGOUME",
+    "title": "The 4 Pound War Dog That Saved an Airfield",
+    "published": "2026-12-29T14:31:08+00:00",
+    "views": 1135
+   },
+   {
+    "id": "QVLRrMDSfbc",
+    "title": "Take Her Down: A Captain's Last Order",
+    "published": "2026-12-29T02:31:02+00:00",
+    "views": 1007
+   },
+   {
+    "id": "6bm1jYDmmkY",
+    "title": "He Bombed Japan, Then Went Back to Forgive",
+    "published": "2026-12-28T18:31:24+00:00",
+    "views": 644
+   },
+   {
+    "id": "moWk7Y3Rz70",
+    "title": "Elephant Bill's Escape Over the Mountains",
+    "published": "2026-12-28T10:30:30+00:00",
+    "views": 707
+   },
+   {
+    "id": "M9wtO3ux_Cs",
+    "title": "The Submarine That Sank a Train",
+    "published": "2026-12-28T02:31:10+00:00",
+    "views": 1081
+   },
+   {
+    "id": "oXdmI7L1ofY",
+    "title": "China Broke Its Own River to Stop Japan",
+    "published": "2026-12-27T18:31:44+00:00",
+    "views": 1081
+   },
+   {
     "id": "KvYCTD0kjaM",
     "title": "The Lost B-29 That Stalin Copied",
     "published": "2026-12-27T10:30:38+00:00",
-    "views": 1145
+    "views": 1249
    },
    {
     "id": "Ae64D_J5iTk",
     "title": "The US Destroyer That Fought for Japan",
     "published": "2026-12-27T02:30:55+00:00",
-    "views": 1269
+    "views": 1342
    },
    {
     "id": "QnIlhWcJgyM",
     "title": "The Night Raid That Freed 500 Prisoners",
     "published": "2026-12-26T15:00:46+00:00",
-    "views": 162
+    "views": 509
    },
    {
     "id": "G0fXBCA0fv4",
     "title": "Olympic Runner Survived 47 Days on a Raft",
     "published": "2026-12-26T05:00:26+00:00",
-    "views": 402
+    "views": 448
    },
    {
     "id": "A9tcuBDUegU",
     "title": "Left for Dead, He Still Warned the Marines",
     "published": "2026-12-25T12:30:36+00:00",
-    "views": 1041
+    "views": 1043
    },
    {
     "id": "pqHCvSEJGsI",
     "title": "The Typhoon That Sank 3 US Warships",
     "published": "2026-12-25T02:30:35+00:00",
-    "views": 1577
-   },
-   {
-    "id": "Dz2_1SZQUKo",
-    "title": "Saburo Sakai: Wounded, He Flew Almost 5 Hours",
-    "published": "2026-12-24T12:30:31+00:00",
-    "views": 1869
-   },
-   {
-    "id": "BolMMFg54Xs",
-    "title": "USS England: 6 Japanese Submarines in 12 Days",
-    "published": "2026-12-24T07:30:34+00:00",
-    "views": 1342
-   },
-   {
-    "id": "2CfEXjIzRLY",
-    "title": "PT-109: The Coconut That Saved a Future President",
-    "published": "2026-12-24T02:30:31+00:00",
-    "views": 413
-   },
-   {
-    "id": "_DaFUWHO3aE",
-    "title": "Iwo Jima: The Flag Before the Famous Photo",
-    "published": "2026-12-23T12:30:34+00:00",
-    "views": 1196
-   },
-   {
-    "id": "_fhmLgXuHdo",
-    "title": "The Tennis Court Battle of Kohima, 1944",
-    "published": "2026-12-23T07:30:37+00:00",
-    "views": 405
-   },
-   {
-    "id": "9jgV3sRzrm8",
-    "title": "USS Indianapolis: Sunk After Delivering the Bomb",
-    "published": "2026-12-23T02:30:34+00:00",
-    "views": 858
-   },
-   {
-    "id": "fLriXAx7WQA",
-    "title": "Flying Tigers: The Secret American Pilots in China",
-    "published": "2026-12-22T12:30:38+00:00",
-    "views": 1157
-   },
-   {
-    "id": "WlcE08aaLgc",
-    "title": "USS Laffey: The Destroyer That Survived 22 Planes",
-    "published": "2026-12-22T07:30:28+00:00",
-    "views": 1103
-   },
-   {
-    "id": "Q3G9CfzTX8U",
-    "title": "Subhas Chandra Bose's Secret Submarine Swap at Sea",
-    "published": "2026-12-22T02:30:37+00:00",
-    "views": 1158
+    "views": 1605
    }
   ],
   "avatar": "https://yt3.googleusercontent.com/JuK3D187KDvg3j8pdg1FAtDrVZ5EQQIBpeSKaLi0CDMdT67ASbtRqvgYMo-A7_qqePMWEyDi9w=s176-c-k-c0x00ffffff-no-rj",
-  "totalViews": 113021,
-  "totalVideos": 133
+  "totalViews": 122026,
+  "totalVideos": 142
  },
  {
   "slug": "upscprepindia",
@@ -226,99 +293,99 @@
   "url": "https://www.youtube.com/channel/UCr1aZUGB6Goyrv6Zn0SxQ-g",
   "videos": [
    {
+    "id": "0b_bh4jc2Yc",
+    "title": "Indonesia Puts a Brake on Nickel",
+    "published": "2026-12-30T14:30:36+00:00",
+    "views": 4
+   },
+   {
+    "id": "b-H9DERm4K4",
+    "title": "Spain's Plastic Sea Seen From Space",
+    "published": "2026-12-30T08:30:36+00:00",
+    "views": 549
+   },
+   {
+    "id": "X1qXDnS48wU",
+    "title": "China's Iron Mountain in Africa",
+    "published": "2026-12-30T02:30:26+00:00",
+    "views": 74
+   },
+   {
+    "id": "ffE0HcSU_GI",
+    "title": "Cargo Ships Hit in Black Sea",
+    "published": "2026-12-29T20:30:37+00:00",
+    "views": 58
+   },
+   {
+    "id": "uxTQE_02jSQ",
+    "title": "Europe Shuts Door on Russian LNG",
+    "published": "2026-12-29T14:30:22+00:00",
+    "views": 1463
+   },
+   {
+    "id": "kfhuTs_poF4",
+    "title": "Japan's Chip Deal Angers China",
+    "published": "2026-12-29T08:30:32+00:00",
+    "views": 1549
+   },
+   {
+    "id": "MJCQKoai0T8",
+    "title": "Sheikh Hasina Turned Back",
+    "published": "2026-12-29T02:30:23+00:00",
+    "views": 1407
+   },
+   {
+    "id": "RhbctCeyTtM",
+    "title": "China's Back Door to the Ocean",
+    "published": "2026-12-28T20:30:32+00:00",
+    "views": 3090
+   },
+   {
+    "id": "pty8PYRJhDA",
+    "title": "The Country Few Recognise",
+    "published": "2026-12-28T14:30:27+00:00",
+    "views": 503
+   },
+   {
+    "id": "kl2r3szBN4M",
+    "title": "US Military Drills Near Cuba",
+    "published": "2026-12-28T08:31:06+00:00",
+    "views": 35
+   },
+   {
+    "id": "TThx4wVNhvU",
+    "title": "Tankers Burning in Hormuz?",
+    "published": "2026-12-28T02:30:22+00:00",
+    "views": 90
+   },
+   {
+    "id": "tb1t1N1BGE8",
+    "title": "Who Will Get Diego Garcia?",
+    "published": "2026-12-27T18:31:41+00:00",
+    "views": 975
+   },
+   {
     "id": "8k4D--IV300",
     "title": "Christmas Truce Over, Kyiv Hit",
     "published": "2026-12-27T10:30:22+00:00",
-    "views": 554
+    "views": 794
    },
    {
     "id": "9AQrwKc7y20",
     "title": "China Sends Ships East of Taiwan",
     "published": "2026-12-27T02:30:16+00:00",
-    "views": 732
+    "views": 1032
    },
    {
     "id": "OoDiw3l4R70",
     "title": "IMEC Corridor Explained",
     "published": "2026-12-26T15:00:31+00:00",
-    "views": 1145
-   },
-   {
-    "id": "XjtVO_tw5gY",
-    "title": "Finland Shoots Down a Missile",
-    "published": "2026-12-26T11:00:27+00:00",
-    "views": 965
-   },
-   {
-    "id": "N2IhPiayvKA",
-    "title": "US China Trade Truce Extended",
-    "published": "2026-12-26T07:00:38+00:00",
-    "views": 1118
-   },
-   {
-    "id": "KViLSiyqw64",
-    "title": "Mexico Tariffs on India Explained",
-    "published": "2026-12-25T16:00:36+00:00",
-    "views": 1013
-   },
-   {
-    "id": "IIFoIlLLAmw",
-    "title": "Panama Canal Fight Explained",
-    "published": "2026-12-25T13:00:21+00:00",
-    "views": 195
-   },
-   {
-    "id": "-qPMKv52Ne8",
-    "title": "Japan Defence Plan vs China Explained",
-    "published": "2026-12-25T07:00:28+00:00",
-    "views": 611
-   },
-   {
-    "id": "uO71lsY4i_s",
-    "title": "Qatar Gas Tanker Attack and India",
-    "published": "2026-12-25T01:00:38+00:00",
-    "views": 171
-   },
-   {
-    "id": "dMYdeOh6D1w",
-    "title": "Pakistan Mediator in US Iran Talks Explained",
-    "published": "2026-12-24T13:00:38+00:00",
-    "views": 456
-   },
-   {
-    "id": "kaU0rJ3hb7o",
-    "title": "US China Chip War Explained",
-    "published": "2026-12-24T07:00:24+00:00",
-    "views": 45
-   },
-   {
-    "id": "GlBGXVTV3WU",
-    "title": "Russia Ukraine Talks on Hold Explained",
-    "published": "2026-12-24T01:00:27+00:00",
-    "views": 842
-   },
-   {
-    "id": "ylSXcnqbT40",
-    "title": "India and the Red Sea Route",
-    "published": "2026-12-23T13:00:33+00:00",
-    "views": 47
-   },
-   {
-    "id": "788UW6j6RCA",
-    "title": "India Chabahar Port Explained",
-    "published": "2026-12-23T07:00:28+00:00",
-    "views": 1228
-   },
-   {
-    "id": "RsVnfQhZfZs",
-    "title": "China Rare Earth Squeeze Explained",
-    "published": "2026-12-23T01:00:28+00:00",
-    "views": 794
+    "views": 1253
    }
   ],
   "avatar": "https://yt3.googleusercontent.com/c9VMTYolYYWZmC62YRqPbx9NrONj8PviemmAtdRD9x-NV9hy7ns88ASFY5avMwQdyzLK0EUu3w=s176-c-k-c0x00ffffff-no-rj",
-  "totalViews": 12271,
-  "totalVideos": 22
+  "totalViews": 23343,
+  "totalVideos": 34
  },
  {
   "slug": "stubbornlittlefort",
@@ -329,39 +396,99 @@
   "url": "https://www.youtube.com/channel/UCV1w98BQTCgXjJqz9oy_2mQ",
   "videos": [
    {
+    "id": "pVG6MFY36NQ",
+    "title": "How a Bee Hive Survives Winter and Thieves",
+    "published": "2026-12-30T14:30:45+00:00",
+    "views": 472
+   },
+   {
+    "id": "ZMQcO2gFw1Y",
+    "title": "How the Internet Crosses the Ocean",
+    "published": "2026-12-30T08:30:31+00:00",
+    "views": 1735
+   },
+   {
+    "id": "nBt3SwJh3P0",
+    "title": "How Can a House of Snow Keep You Warm?",
+    "published": "2026-12-30T02:30:50+00:00",
+    "views": 3289
+   },
+   {
+    "id": "tVNjvHe15nw",
+    "title": "How an Oil Rig Survives the Open Sea",
+    "published": "2026-12-29T20:30:46+00:00",
+    "views": 1053
+   },
+   {
+    "id": "JajHNcEnEho",
+    "title": "Why Banknotes Are So Hard to Fake",
+    "published": "2026-12-29T14:30:33+00:00",
+    "views": 2822
+   },
+   {
+    "id": "tSBDy5W7UpQ",
+    "title": "How a Tunnel Survives Under the Sea",
+    "published": "2026-12-29T08:30:31+00:00",
+    "views": 1201
+   },
+   {
+    "id": "4ZujBIYd2NI",
+    "title": "What Stops a Lift If the Rope Snaps?",
+    "published": "2026-12-29T02:30:30+00:00",
+    "views": 1316
+   },
+   {
+    "id": "coPNPqGkxww",
+    "title": "Why Plane Windows Have a Tiny Hole",
+    "published": "2026-12-28T20:30:37+00:00",
+    "views": 1343
+   },
+   {
+    "id": "KGDUuAxETX4",
+    "title": "How the Great Pyramid Was Built to Last",
+    "published": "2026-12-28T14:30:40+00:00",
+    "views": 1993
+   },
+   {
+    "id": "3-LrYBB68SI",
+    "title": "How a Space Suit Keeps You Alive",
+    "published": "2026-12-28T08:30:32+00:00",
+    "views": 1250
+   },
+   {
+    "id": "lVabW61yLHY",
+    "title": "How the Doomsday Seed Vault Survives",
+    "published": "2026-12-28T02:30:28+00:00",
+    "views": 1167
+   },
+   {
+    "id": "UNGUB77worw",
+    "title": "How a Dam Holds Back a Whole Lake",
+    "published": "2026-12-27T18:31:52+00:00",
+    "views": 1310
+   },
+   {
     "id": "NOnCdOFEvxY",
     "title": "How a Black Box Survives a Plane Crash",
     "published": "2026-12-27T10:30:30+00:00",
-    "views": 1344
+    "views": 2144
    },
    {
     "id": "kNRBaPr4jo0",
     "title": "How Skyscrapers Survive the Wind",
     "published": "2026-12-27T02:30:38+00:00",
-    "views": 1163
+    "views": 1233
    },
    {
     "id": "LpVFyMM8lKI",
     "title": "How a Submarine Stays Hidden",
     "published": "2026-12-26T12:30:31+00:00",
-    "views": 1193
-   },
-   {
-    "id": "bm7QcfXuq1I",
-    "title": "How a Castle Survives a Siege",
-    "published": "2026-12-26T07:30:31+00:00",
-    "views": 1340
-   },
-   {
-    "id": "npIQLqFGs9U",
-    "title": "How Lighthouses Survive the Sea",
-    "published": "2026-12-26T02:30:22+00:00",
-    "views": 1413
+    "views": 1218
    }
   ],
   "avatar": "https://yt3.googleusercontent.com/DPzfc80Ko_Bb4vp9GybkXQqZky7Bwd1O0H8IPj4TkndmUm6A5uqA3tNuIpNppf27moXThVoHFA=s176-c-k-c0x00ffffff-no-rj",
-  "totalViews": 6453,
-  "totalVideos": 5
+  "totalViews": 23811,
+  "totalVideos": 17
  },
  {
   "slug": "lineofcollapse",
@@ -372,20 +499,104 @@
   "url": "https://www.youtube.com/channel/UCvgYR-juVtkCbNLJKQOqHCA",
   "videos": [
    {
+    "id": "RQx2iaGQ3pk",
+    "title": "Why Did Cleopatra's Ships Sail Away?",
+    "published": "2026-12-30T14:30:47+00:00",
+    "views": 244
+   },
+   {
+    "id": "OYLf3LiRYEE",
+    "title": "Why Did These Vikings Fight Without Armour?",
+    "published": "2026-12-30T08:31:02+00:00",
+    "views": 1061
+   },
+   {
+    "id": "4z5fGNZpp2Q",
+    "title": "How Do You Hide a Whole Army Beside a Road?",
+    "published": "2026-12-30T02:30:40+00:00",
+    "views": 1091
+   },
+   {
+    "id": "HHP4TZPlXgw",
+    "title": "Why Did Napoleon Give Up the High Ground?",
+    "published": "2026-12-29T20:30:39+00:00",
+    "views": 1552
+   },
+   {
+    "id": "hXbDeRdjEoU",
+    "title": "Why Did Nelson Sail Straight at the Enemy?",
+    "published": "2026-12-29T14:30:47+00:00",
+    "views": 1114
+   },
+   {
+    "id": "TO2fGLBLrxc",
+    "title": "How Were Three Roman Legions Trapped?",
+    "published": "2026-12-29T08:30:55+00:00",
+    "views": 932
+   },
+   {
+    "id": "C8ljviSGboM",
+    "title": "How Do You Stop Eighty War Elephants?",
+    "published": "2026-12-29T02:30:55+00:00",
+    "views": 1239
+   },
+   {
+    "id": "jieNdFxD_G8",
+    "title": "How Did Mud Help Win Agincourt?",
+    "published": "2026-12-28T20:30:54+00:00",
+    "views": 1048
+   },
+   {
+    "id": "ax5_kRlwT5o",
+    "title": "Why Did the Bigger Fleet Lose at Salamis?",
+    "published": "2026-12-28T14:30:59+00:00",
+    "views": 1
+   },
+   {
+    "id": "utinfAm8LR4",
+    "title": "How Did One Mountain Path Break a Stand?",
+    "published": "2026-12-28T08:30:47+00:00",
+    "views": 1066
+   },
+   {
+    "id": "mJn3quvpzgY",
+    "title": "How Did a Smaller Army Win at Marathon?",
+    "published": "2026-12-28T02:30:57+00:00",
+    "views": 1615
+   },
+   {
+    "id": "DLlYbNqS6SI",
+    "title": "Caesar Was Besieging Them. Then He Got Besieged.",
+    "published": "2026-12-27T18:31:53+00:00",
+    "views": 1022
+   },
+   {
     "id": "tS8kSiUP-7o",
     "title": "Hitler's Last Big Attack Ran Out of Fuel",
     "published": "2026-12-27T10:30:47+00:00",
-    "views": 998
+    "views": 1035
    },
    {
     "id": "pHaNcf7y3L4",
     "title": "The Shield Wall Broke When the Enemy Ran Away",
     "published": "2026-12-27T02:30:41+00:00",
-    "views": 1826
+    "views": 2012
    }
   ],
   "avatar": "https://yt3.googleusercontent.com/dbIcNkIaY202gZjAr3QZGzwGxOGlQcnTZl3Rerk0sczGmRwlQXnpMVwpgLbZq6H8Cx2_V9XVzg=s176-c-k-c0x00ffffff-no-rj",
-  "totalViews": 2824,
-  "totalVideos": 2
+  "totalViews": 15032,
+  "totalVideos": 14
+ },
+ {
+  "slug": "mathematicsfromscranton",
+  "name": "Mathematics From Scranton",
+  "subject": "Mathematics",
+  "line": "The maths behind how things work, shown step by step in short 3D videos.",
+  "id": "UCS0kbLgKc43XvJajWfemIiw",
+  "url": "https://www.youtube.com/channel/UCS0kbLgKc43XvJajWfemIiw",
+  "videos": [],
+  "avatar": "https://yt3.googleusercontent.com/3qIqx32EhB6L-AK7j-gRDyQpZiNcZ0C6fJcWKlP8gQ88Vvtz8_1H-m6Jy0wcbouPaXP28QKi=s176-c-k-c0x00ffffff-no-rj",
+  "totalViews": 0,
+  "totalVideos": 0
  }
 ]

@@ -224,7 +224,7 @@ export default function EducationMaps() {
       <section className="mv mv--tint" id="reel">
         <div className="wrap">
           <h2>Animated map and 3D explainer video portfolio</h2>
-          <p className="mv-intro">Educational animation for geography, history, geopolitics, engineering and exam preparation. These are original productions from my own channels, not client commissions, shown newest first with YouTube view counts updated through the day.</p>
+          <p className="mv-intro">Educational animation for geography, history, geopolitics, engineering, mathematics and exam preparation. These are original productions from my own channels, not client commissions, shown newest first with YouTube view counts updated through the day.</p>
           <Reel now={now} {...player} />
         </div>
       </section>
