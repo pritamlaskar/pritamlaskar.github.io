@@ -199,8 +199,7 @@ export default function Studio() {
                     <h3>{c.subject}</h3>
                     <p>{c.line}</p>
                     <p className="s-bento__links">
-                      {c.videos.length ? <a href="#films" onClick={() => setFilter(c.slug)}>See the videos</a> : <span>New videos coming</span>}
-                      <a href={c.url} target="_blank" rel="noopener">{c.name} ↗</a>
+                      <a href={c.url} target="_blank" rel="noopener" aria-label={`See the videos on ${c.name}`}>See the videos ↗</a>
                     </p>
                   </div>
                 </li>
