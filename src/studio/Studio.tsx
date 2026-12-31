@@ -150,9 +150,46 @@ function Films({ open, filter, setFilter }: { open: (f: Film) => void; filter: s
   );
 }
 
+/** Header shared by the studio pages. `base` prefixes the section links when we are not on the home page. */
+export function Bar({ base = '' }: { base?: string }) {
+  const [nav, setNav] = useState(false);
+  return (
+    <header className="s-bar">
+      <a href={base || '#top'} aria-label="Scranton Animation Lab, home"><Wordmark /></a>
+      <button className="s-menu" aria-expanded={nav} aria-controls="s-nav" onClick={() => setNav(!nav)}>{nav ? 'Close' : 'Menu'}</button>
+      <nav id="s-nav" className={nav ? 's-nav is-open' : 's-nav'} aria-label="Primary">
+        {menu.map(([href, label]) => <a key={href} href={base + href} onClick={() => setNav(false)}>{label}</a>)}
+        <a href="/scranton-animation-lab/pricing.html">Pricing</a>
+        <a href="/">Main site</a>
+        <a className="s-nav__cta" href="/scranton-animation-lab/pricing.html#book">Book a call</a>
+      </nav>
+    </header>
+  );
+}
+
+export function Foot() {
+  return (
+    <footer className="s-foot">
+      <div className="s-wrap">
+        <Wordmark />
+        <ul aria-label="Channels">
+          {data.map((c) => <li key={c.slug}><a href={c.url} target="_blank" rel="noopener">{c.name}</a></li>)}
+        </ul>
+        <div className="s-foot__base">
+          <span>© {new Date().getFullYear()} Pritam Laskar.</span>
+          <a href={LINKEDIN} target="_blank" rel="noopener">LinkedIn</a>
+          <a href="/scranton-animation-lab/pricing.html">Pricing</a>
+          <a href="/contact.html">Contact</a>
+          <a href="/terms.html">Terms</a>
+          <a href="/privacy-policy.html">Privacy</a>
+        </div>
+      </div>
+    </footer>
+  );
+}
+
 export default function Studio() {
   useReveal();
-  const [nav, setNav] = useState(false);
   const [filter, setFilter] = useState('all');
   const [film, setFilm] = useState<Film | null>(null);
   const dialog = useRef<HTMLDialogElement>(null);
@@ -166,15 +203,7 @@ export default function Studio() {
 
   return (
     <>
-      <header className="s-bar">
-        <a href="#top" aria-label="Scranton Animation Lab, top of page"><Wordmark /></a>
-        <button className="s-menu" aria-expanded={nav} aria-controls="s-nav" onClick={() => setNav(!nav)}>{nav ? 'Close' : 'Menu'}</button>
-        <nav id="s-nav" className={nav ? 's-nav is-open' : 's-nav'} aria-label="Primary">
-          {menu.map(([href, label]) => <a key={href} href={href} onClick={() => setNav(false)}>{label}</a>)}
-          <a href="/">Main site</a>
-          <a className="s-nav__cta" href="/#book">Book a call</a>
-        </nav>
-      </header>
+      <Bar />
 
       <main id="top">
         <Hero open={setFilm} />
@@ -253,7 +282,7 @@ export default function Studio() {
               <h2>Custom curriculum map videos and explainers</h2>
               <p className="s-intro">For schools, textbook publishers, EdTech teams and NGOs. You receive the final MP4, a clean master without captions or watermark, and map stills. The videos shown here are original productions from our own channels, not client commissions.</p>
               <div className="s-actions">
-                <a className="s-btn s-btn--solid" href="/#book">Book a free 15 minute call</a>
+                <a className="s-btn s-btn--solid" href="/scranton-animation-lab/pricing.html#book">Book a free 15 minute call</a>
                 <a className="s-btn" href="/contact.html">Ask about a project</a>
               </div>
             </div>
@@ -264,22 +293,7 @@ export default function Studio() {
         </section>
       </main>
 
-      <footer className="s-foot">
-        <div className="s-wrap">
-          <Wordmark />
-          <ul aria-label="Channels">
-            {data.map((c) => <li key={c.slug}><a href={c.url} target="_blank" rel="noopener">{c.name}</a></li>)}
-          </ul>
-          <div className="s-foot__base">
-            <span>© {new Date().getFullYear()} Pritam Laskar.</span>
-            <a href={LINKEDIN} target="_blank" rel="noopener">LinkedIn</a>
-            <a href="/pricing.html">Pricing</a>
-            <a href="/contact.html">Contact</a>
-            <a href="/terms.html">Terms</a>
-            <a href="/privacy-policy.html">Privacy</a>
-          </div>
-        </div>
-      </footer>
+      <Foot />
 
       {film && (
         <dialog ref={dialog} className="s-player" aria-label={film.title} onClose={() => setFilm(null)} onClick={(e) => e.target === dialog.current && setFilm(null)}>

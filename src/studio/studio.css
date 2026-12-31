@@ -149,3 +149,8 @@ button:hover > .s-play { scale: 1.12; }
   .s-bar .s-logo { font-size: 1.4rem; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } *, *::before { animation: none !important; transition: none !important; } }
+
+.s-price { padding-top: 130px; }
+.calendar { max-width: 1000px; margin: 36px auto 0; border-radius: 16px; background: #fff; overflow: hidden; }
+.calendar__widget { min-width: 320px; height: 720px; }
+@media (max-width: 700px) { .calendar__widget { height: 820px; } }
