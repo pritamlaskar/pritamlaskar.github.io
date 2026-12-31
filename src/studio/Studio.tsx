@@ -209,7 +209,7 @@ export default function Studio() {
         <Hero open={setFilm} />
 
         <dl className="s-wrap s-stats">
-          <div><dd>{totalFilms}</dd><dt>videos published</dt></div>
+          <div><dd>{totalFilms}</dd><dt>shorts published</dt></div>
           <div><dd>{compact(totalViews)}</dd><dt>views on YouTube</dt></div>
           <div><dd>{data.length}</dd><dt>channels</dt></div>
           <div><dd>2</dd><dt>languages: English and Hindi</dt></div>
