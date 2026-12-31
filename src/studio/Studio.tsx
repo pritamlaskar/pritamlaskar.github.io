@@ -42,7 +42,7 @@ const menu = [
   ['#worlds', 'Subjects'],
   ['#films', 'Videos'],
   ['#process', 'Process'],
-  ['#work', 'For schools'],
+  ['#work', 'For Education Providers'],
 ];
 
 const process = [
@@ -101,7 +101,7 @@ function Hero({ open }: { open: (f: Film) => void }) {
           {c.videos.length
             ? <button className="s-btn s-btn--solid" onClick={() => open(films.find((f) => f.channel.slug === c.slug)!)}>▶ Watch a sample video</button>
             : <a className="s-btn s-btn--solid" href={c.url} target="_blank" rel="noopener">Visit the channel ↗</a>}
-          <a className="s-btn" href="#work">For schools and publishers</a>
+          <a className="s-btn" href="#work">For Education Providers</a>
         </div>
       </div>
       <ul className="s-wrap s-shelf" onMouseEnter={() => hold(true)} onMouseLeave={() => hold(false)}>
@@ -278,7 +278,7 @@ export default function Studio() {
         <section className="s-section s-work" id="work">
           <div className="s-wrap s-work__in">
             <div>
-              <p className="s-label">For schools and publishers</p>
+              <p className="s-label">For Education Providers</p>
               <h2>Custom curriculum map videos and explainers</h2>
               <p className="s-intro">For schools, textbook publishers, EdTech teams and NGOs. You receive the final MP4, a clean master without captions or watermark, and map stills. The videos shown here are original productions from our own channels, not client commissions.</p>
               <div className="s-actions">
