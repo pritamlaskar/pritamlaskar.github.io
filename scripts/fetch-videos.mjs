@@ -68,12 +68,4 @@ for (const channel of data) {
   await profile(channel);
 }
 
-// counted in the studio's channel totals only, so it stays out of videos.json
-const extra = new URL('../src/studio/sprouting.json', import.meta.url);
-const sprouting = JSON.parse(readFileSync(extra, 'utf8'));
-await profile(sprouting);
-delete sprouting.avatar;
-delete sprouting.url;
-writeFileSync(extra, JSON.stringify(sprouting) + '\n');
-
 writeFileSync(file, JSON.stringify(data, null, 1) + '\n');
