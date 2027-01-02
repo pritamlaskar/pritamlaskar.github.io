@@ -11,11 +11,22 @@ const since = { upscprepindia: '2026-12-21', stubbornlittlefort: '2026-12-26' };
 const decode = (s) => s.replace(/&quot;/g, '"').replace(/&#39;|&apos;/g, "'").replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&amp;/g, '&');
 const clean = (s) => decode(s).replace(/#\S+/g, '').replace(/\s*[\u2013\u2014]\s*/g, ', ').replace(/\s+/g, ' ').trim();
 
+// YouTube's feed sometimes refuses build servers, so try both addresses a few times
+async function feed(id) {
+  const urls = [`channel_id=${id}`, `playlist_id=UUSH${id.slice(2)}`];
+  let status;
+  for (let i = 0; i < 6; i++) {
+    const res = await fetch(`https://www.youtube.com/feeds/videos.xml?${urls[i % 2]}`, { signal: AbortSignal.timeout(20000) });
+    if (res.ok) return res.text();
+    status = res.status;
+    await new Promise((done) => setTimeout(done, 3000 * (i + 1)));
+  }
+  throw new Error(`HTTP ${status}`);
+}
+
 for (const channel of data) {
   try {
-    const res = await fetch(`https://www.youtube.com/feeds/videos.xml?channel_id=${channel.id}`, { signal: AbortSignal.timeout(20000) });
-    if (!res.ok) throw new Error(`HTTP ${res.status}`);
-    const videos = (await res.text()).split('<entry>').slice(1)
+    const videos = (await feed(channel.id)).split('<entry>').slice(1)
       .filter((e) => e.includes('youtube.com/shorts/'))
       .map((e) => ({
         id: e.match(/<yt:videoId>([\w-]{11})<\/yt:videoId>/)?.[1],
@@ -56,5 +67,13 @@ for (const channel of data) {
   channel.url = `https://www.youtube.com/channel/${channel.id}`;
   await profile(channel);
 }
+
+// counted in the studio's channel totals only, so it stays out of videos.json
+const extra = new URL('../src/studio/sprouting.json', import.meta.url);
+const sprouting = JSON.parse(readFileSync(extra, 'utf8'));
+await profile(sprouting);
+delete sprouting.avatar;
+delete sprouting.url;
+writeFileSync(extra, JSON.stringify(sprouting) + '\n');
 
 writeFileSync(file, JSON.stringify(data, null, 1) + '\n');
