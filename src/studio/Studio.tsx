@@ -5,7 +5,10 @@ import Booking from '../Booking';
 import data from '../videos.json';
 import sprouting from './sprouting.json';
 
-const ROOT = '/scranton-animation-lab/';
+// '/' on scrantonanimation.com, the folder address on the personal site
+const ROOT: string = import.meta.env.VITE_STUDIO_ROOT ?? '/scranton-animation-lab/';
+// the legal pages live on the personal site
+const LEGAL = ROOT === '/' ? 'https://pritamlaskar.github.io' : '';
 const EMAIL = 'itspmlaskar@gmail.com';
 const href = (page: string) => (page === 'index' ? ROOT : `${ROOT}${page}.html`);
 const SAMPLE = `${href('contact')}#brief`;
@@ -69,8 +72,8 @@ const Foot = () => (
       <Wordmark />
       <div className="s-foot__base">
         <span>© {new Date().getFullYear()} Scranton Animation Lab.</span>
-        <a href="/privacy-policy.html">Privacy</a>
-        <a href="/terms.html">Terms</a>
+        <a href={`${LEGAL}/privacy-policy.html`}>Privacy</a>
+        <a href={`${LEGAL}/terms.html`}>Terms</a>
         <a href={`${href('process-and-accuracy')}#accessibility`}>Accessibility statement</a>
         <a href={`${href('process-and-accuracy')}#ai`}>How I use AI</a>
         <a href={href('samples') + '#archive'}>YouTube showcase archive</a>
